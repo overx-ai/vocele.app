@@ -30,7 +30,7 @@ Same five-cluster shape per locale (all ten locales; ru pl pt de fr it ja ar are
   - IELTS & TOEFL speaking practice with AI — /blog/ielts-toefl-speaking-practice-ai
   - job interview English: the 27 phrases — planned (P-102) — en
   - US citizenship interview English practice — planned (P-103) — en
-  - how much does an English tutor cost (2026) — planned — en (Praktika's best-performing format)
+  - How Much Does an English Tutor Cost? 2026 Rates by Month, /blog/english-tutor-cost (2026-11-30), en
   - inglés para entrevista de trabajo: /es/blog/ingles-para-entrevista-de-trabajo (P-203, 2026-10-26), es
   - inglés para la entrevista de ciudadanía — planned (P-202) — es
 - Notes from review: 2026-10-09: the ES pillar is the site's biggest non-brand earner (222 impr, pos ~7.9) with 0 clicks. The SERP above it is schools selling classes (Berlitz, aprendemas: "la IA no reemplaza al profesor") and AI-app listicles; retitled to promise the cost answer and a verdict. Spanish money-decision content is where Google already trusts us; P-206 (apps para aprender inglés hablando) is the natural next ES piece.

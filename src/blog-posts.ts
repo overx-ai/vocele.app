@@ -156,6 +156,16 @@ export const BLOG_POSTS: BlogPost[] = [
     category: { label: 'Comparison', gradient: 'learn' },
   },
   {
+    slug: 'blog/english-tutor-cost',
+    locale: 'en',
+    title: 'How Much Does an English Tutor Cost? 2026 Rates by Month',
+    cardTitle: 'How much an English tutor costs',
+    description:
+      "An English tutor costs $15 to $40 an hour online in 2026. Here's what that is per month and per year at two lessons a week, and where the extra month hides.",
+    datePublished: '2026-11-30',
+    category: { label: 'Coaching', gradient: 'talk' },
+  },
+  {
     slug: "blog/ponimayu-anglijskij-no-ne-mogu-govorit",
     locale: 'ru',
     title: "Понимаю английский, но не могу говорить: что делать",

@@ -49,6 +49,7 @@ Maintained by `/seo write` (append) and `/seo review` (verdict column). Site liv
 | /ru/blog/kak-perestat-boyatsya-govorit-na-anglijskom | ru | как перестать бояться говорить на английском | A | 2026-11-09 | | | | | | weekly run; judge 84 PASS, no native read yet. Inbound from /ru/blog/ponimayu-anglijskij-no-ne-mogu-govorit, /ru/blog/kak-ubrat-akcent-v-anglijskom, plus /ru home (3 newest) and /ru/blog index |
 | /pl/blog/rozmowa-kwalifikacyjna-po-angielsku | pl | rozmowa kwalifikacyjna po angielsku pytania i odpowiedzi | C | 2026-11-16 | | | | | | weekly run; judge 81 PASS, no native read yet. First pl C page. Inbound from /pl/blog/jak-przelamac-bariere-jezykowa, /pl/blog/polski-akcent-w-angielskim, plus /pl home (3 newest) and /pl/blog index |
 | /pt/blog/como-perder-o-medo-de-falar-ingles | pt | como perder o medo de falar inglês | A | 2026-11-23 | | | | | | weekly run; judge 80 PASS (rev 1, fixes applied), no native read yet. Inbound from /pt/blog/entendo-ingles-mas-nao-consigo-falar, /pt/blog/pronuncia-do-ed-em-ingles, plus /pt home (newest) and /pt/blog index |
+| /blog/english-tutor-cost | | how much does an english tutor cost 2026 | C | 2026-11-30 | | | | | | weekly run; judge 80 PASS (fixes applied). Inbound from /blog/ai-speaking-coach-vs-human-tutor (FAQ), /blog/ielts-toefl-speaking-practice-ai, /blog/best-ai-language-tutor-app, /blog/understand-english-but-cant-speak, plus /en home (3 newest) and /blog index. Re-verify italki and Preply rates at next review |
 
 ## Open issues found in review (2026-10-09)
 

@@ -1,0 +1,154 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const faq = [
+  {
+    q: 'How much does an English tutor cost per hour?',
+    a: "Online, about $15 to $40 an hour in 2026, by italki's guide, with Preply's adult average at $16. In person, expect $30 to $100, more in New York or San Francisco. Exam prep and business English sit higher than general conversation.",
+  },
+  {
+    q: 'How much is an English tutor per month?',
+    a: "At two one-hour lessons a week, about $139 a month at $16 an hour, $217 at $25 and $347 at $40. Those use the real average of 8.67 lessons a month. If you pay per 28-day cycle, you'll be charged 13 times a year.",
+  },
+  {
+    q: 'How much does IELTS or TOEFL tutoring cost?',
+    a: "italki lists $20 to $60 an hour for IELTS prep and $20 to $55 for TOEFL. Preply's averages are $18 and $19. Ten weeks at two lessons a week is 20 lessons, so roughly $360 to $1,200 depending on the tutor.",
+  },
+  {
+    q: "What's the cheapest way to practice speaking English?",
+    a: "Group classes, which italki puts at $15 to $30 per student per hour, and community conversation tutors at the low end of marketplace rates. AI speaking apps cost less again per month, though they're no substitute for a person if you need accountability.",
+  },
+  {
+    q: 'Is $20 an hour too cheap for an English tutor?',
+    a: "No. It's above Preply's $16 average for adult lessons. Price tells you less than a trial lesson does: check whether the tutor corrects you, remembers your mistakes next time, and lets you do most of the talking.",
+  },
+];
+---
+<ArticleLayout slug="blog/english-tutor-cost" faq={faq}>
+  <p>
+    <strong>Short answer:</strong> an online English tutor costs about $15 to $40 an hour in 2026, and an in-person tutor about $30 to $100, by italki's published ranges. At two lessons a week that's roughly $130 to $350 a month online. Budget for 104 lessons a year, though, because "eight a month" leaves out a month.
+  </p>
+
+  <p>
+    Every page that ranks for this question is written by a company that sells tutoring. Mine sells something too. I'm building Vocele, an AI speaking coach, and I priced it against private tutors on purpose, so I've labeled my bias where it shows up: in the section on how I priced Vocele, and in the one on where it fits. Every rate on this page comes from the tutoring platforms themselves.
+  </p>
+
+  <p>
+    The hourly rate is the number everyone quotes, and it's the least useful one. What you'll actually feel is the monthly charge and the yearly total, and both depend on how often you meet. Most adults who want to speak better book two lessons a week, so that's the schedule I use for every total below.
+  </p>
+
+  <h2>What English tutors charge per hour in 2026</h2>
+
+  <p>
+    Rates depend mostly on three things: whether you meet online or in person, what the tutor specializes in, and where they live. italki's 2026 guide breaks it down like this:
+  </p>
+
+  <table>
+    <thead><tr><th>Type of lesson</th><th>Typical hourly rate</th></tr></thead>
+    <tbody>
+      <tr><td>Group class at a language school</td><td>$15 to $30 per student</td></tr>
+      <tr><td>Private tutor, online</td><td>$15 to $60</td></tr>
+      <tr><td>Private tutor, in person</td><td>$30 to $100</td></tr>
+      <tr><td>Private lesson at a language school</td><td>$40 to $100</td></tr>
+      <tr><td>Business English specialist</td><td>$25 to $60</td></tr>
+      <tr><td>IELTS prep</td><td>$20 to $60</td></tr>
+      <tr><td>TOEFL prep</td><td>$20 to $55</td></tr>
+    </tbody>
+  </table>
+
+  <p>
+    Source: <a href="https://www.italki.com/en/blog/english-tutor-cost" rel="noopener">italki, "How Much Does an English Tutor Cost?"</a>, updated September 2026.
+  </p>
+
+  <p>
+    Marketplace averages sit at the low end of those ranges. <a href="https://preply.com/en/blog/english-tutor-rates" rel="noopener">Preply's own figures</a> put the average adult English lesson at $16 an hour, and speaking practice at the same $16. italki says most of its tutors charge between $4 and $25. <a href="https://promova.com/blog/private-english-tutor-hourly-rate" rel="noopener">Promova</a>, citing Tutors.com, gives $15 to $40 online for independent tutors and $30 to $60 in person.
+  </p>
+
+  <p>
+    City matters more for in-person lessons than online ones. italki lists $45 to $100 an hour in New York and San Francisco, and $25 to $65 in Dallas or Austin. Online, where the tutor lives matters more than where you do. italki's own examples: a native speaker on a platform at $15 an hour, a tutor from the Philippines at $8, a qualified teacher in New York at $80.
+  </p>
+
+  <h2>What that adds up to per month and per year</h2>
+
+  <p>
+    Two lessons a week is 104 lessons a year. Divide by twelve and you get 8.67 lessons a month, not 8. The difference is small per month and adds up to eight extra lessons a year.
+  </p>
+
+  <table>
+    <thead><tr><th>Hourly rate</th><th>Per 4 weeks (8 lessons)</th><th>Real monthly average (8.67)</th><th>Per year (104 lessons)</th></tr></thead>
+    <tbody>
+      <tr><td>$16 (Preply adult average)</td><td>$128</td><td>$139</td><td>$1,664</td></tr>
+      <tr><td>$25</td><td>$200</td><td>$217</td><td>$2,600</td></tr>
+      <tr><td>$40</td><td>$320</td><td>$347</td><td>$4,160</td></tr>
+      <tr><td>$60 (in person)</td><td>$480</td><td>$520</td><td>$6,240</td></tr>
+    </tbody>
+  </table>
+
+  <p>
+    Preply's billing makes the gap visible. <a href="https://help.preply.com/en/articles/4966680-how-does-my-preply-subscription-work" rel="noopener">Its help center</a> says a subscription charges you "every 28 days" for a fixed number of lessons, and the smallest plan is four lessons per cycle. A 28-day cycle runs 13 times a year. So a plan of eight lessons per cycle at $25 is $200 a charge and $2,600 a year, a full $200 more than twelve "monthly" payments of $200 would suggest.
+  </p>
+
+  <p>
+    None of this is hidden. Preply states it plainly, and it's a fair way to sell weekly lessons. It just means the number to compare is the yearly one.
+  </p>
+
+  <h2>Why I used $200 to $320 as the tutor price</h2>
+
+  <p>
+    When I set Vocele's prices, I needed one honest number for "what a private tutor costs," because that's what I decided to compare us with. I chose tutors over cheaper apps for a simple reason: "cheaper than a tutor" is a claim I can actually win, and I'd rather pick a comparison I can defend.
+  </p>
+
+  <p>
+    I settled on $25 to $40 an hour for a qualified online tutor on Preply or italki, twice a week. That's $200 to $320 per eight-lesson block, the range you'll see across this site. Averaged over a real year it's $217 to $347 a month, so the rounder figure I use flatters tutors, not Vocele.
+  </p>
+
+  <p>
+    It's higher than Preply's $16 average, and I think that's right for the comparison. At $16 you can find good conversation partners. If you want someone who plans lessons around your mistakes and teaches you to fix them, you'll usually pay more. The yearly table above works for either.
+  </p>
+
+  <h2>Four things that move the price</h2>
+
+  <ul>
+    <li><strong>Online or in person.</strong> In-person tutors start at about double the online floor in italki's ranges: $30 an hour against $15.</li>
+    <li><strong>Specialty.</strong> Exam prep and business English cost more than general conversation. If you're preparing for the IELTS or TOEFL speaking section, budget the $20 to $60 range, and read <a href="/blog/ielts-toefl-speaking-practice-ai">how to practice for those tests with AI</a> before you book a block of lessons.</li>
+    <li><strong>Lesson length.</strong> If your tutor offers 30-minute lessons, two half-hours a week often cost about the same as one full hour. I'd take the two: you speak on more days.</li>
+    <li><strong>Package size.</strong> Subscriptions and packages lower the hourly rate and lock in the spend. Read the renewal terms before the first payment.</li>
+  </ul>
+
+  <h2>Is a private English tutor worth the money?</h2>
+
+  <p>
+    For some goals, yes, and I'll say so even though I sell the alternative. A good tutor notices why you're stuck. They'll spot that you avoid the past tense, or that you go quiet whenever someone interrupts you. They also hold you to a calendar, and for a lot of adults that appointment is the only thing that makes practice happen.
+  </p>
+
+  <p>
+    Where tutors struggle is volume. Two lessons a week is two short windows to speak, and you have to show up at a fixed time to use them. If what stops you is freezing mid-sentence, as I wrote about in <a href="/blog/understand-english-but-cant-speak">why you understand English but can't speak it</a>, you probably need more reps than two lessons give you.
+  </p>
+
+  <p>
+    I wrote a fuller comparison in <a href="/blog/ai-speaking-coach-vs-human-tutor">AI speaking coach vs. human tutor</a>. The short version: if you can afford it, a tutor for direction plus daily practice somewhere else is the setup I'd pick.
+  </p>
+
+  <h2>Where Vocele fits</h2>
+
+  <p>
+    Vocele is an iPhone app for spoken practice. You talk with an AI coach, it replies aloud, and the words you got wrong are highlighted inside your own sentence with the fix underneath. I built it that way because I wanted learners to see where the mistake was, not just read a corrected version. Pronunciation is scored word by word, and the score history is kept over weeks. A single score is a verdict; the trend is what tells you whether you're improving.
+  </p>
+
+  <p>
+    Plans cost $14.99, $29.99 or $49.99 a month, with 150, 300 or 600 minutes of spoken conversation a month. Yearly plans are $107.88, $215.88 and $359.88. There's a 3-day free trial on every plan, and free accounts can try the app with limited access; what's included is shown in the app. The full breakdown is on the <a href="/pricing">pricing page</a> and the <a href="/fair-use">usage page</a>.
+  </p>
+
+  <p>
+    It doesn't replace a person. There are no live tutors and no certificates. It's not on the App Store yet either, so for now this section is a preview rather than an offer.
+  </p>
+
+  <h2>Key takeaways</h2>
+
+  <ul>
+    <li>Online English tutors cost about $15 to $40 an hour in 2026; in-person tutors about $30 to $100.</li>
+    <li>Two lessons a week is 104 lessons a year, so the real monthly average is 8.67 lessons, not 8.</li>
+    <li>Preply charges every 28 days, which comes to 13 payments a year.</li>
+    <li>At $25 an hour, twice a week costs $2,600 a year.</li>
+  </ul>
+</ArticleLayout>
