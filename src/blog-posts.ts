@@ -146,6 +146,16 @@ export const BLOG_POSTS: BlogPost[] = [
     category: { label: 'Pronunciación', gradient: 'accent' },
   },
   {
+    slug: 'blog/por-que-olvido-las-palabras-en-ingles',
+    locale: 'es',
+    title: 'Por qué olvido las palabras en inglés y cómo retenerlas',
+    cardTitle: '¿Por qué olvidas las palabras en inglés?',
+    description:
+      'Por qué olvidas las palabras en inglés: la curva del olvido, la diferencia entre reconocer y decir, y un repaso que hace que las palabras se queden.',
+    datePublished: '2026-12-07',
+    category: { label: 'Vocabulario', gradient: 'learn' },
+  },
+  {
     slug: 'blog/best-ai-language-tutor-app',
     locale: 'en',
     title: 'Best AI Language Tutor App in 2026: 7 Compared by Problem',

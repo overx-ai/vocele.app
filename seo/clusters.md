@@ -64,7 +64,7 @@ The retention audience: people already using a flashcard app, or people who "lea
 them. Distinct from A (confidence), B (pronunciation) and C (the money decision) — the pain here is
 forgetting, and the competitors are WRD/Anki/Quizlet rather than tutors or conversation apps.
 - Pillar (en): why you forget the words you study — planned (P-130)
-- Pillar (es): planned (P-230)
+- Pillar (es): Por qué olvido las palabras en inglés y cómo retenerlas — /es/blog/por-que-olvido-las-palabras-en-ingles (P-230, 2026-12-07)
 - Supporting:
   - anki for language learning: what it's good at and what it isn't — planned (P-131) — en
   - how many words do you need to be conversational — planned (P-132) — en
