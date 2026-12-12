@@ -25,7 +25,7 @@ test('an API error, an unknown language or a missing token lands on #notify-fail
 test('goes back to the page it was sent from, never to another host', async () => {
   const ok = async () => new Response('{}');
   assert.equal((await subscribe(form({ email: 'a@b.co', lang: 'es', from: '/es/pricing' }), opts(ok))).headers.get('location'), '/es/pricing#notified');
-  for (const from of ['//evil.test/x', 'https://evil.test', '/a?b']) {
+  for (const from of ['//evil.test/x', '/\\evil.test', 'https://evil.test', '/a?b']) {
     assert.equal((await subscribe(form({ email: 'a@b.co', lang: 'es', from }), opts(ok))).headers.get('location'), '/es#notified');
   }
 });

@@ -63,11 +63,10 @@ mirror: the Outfit `--font-display`, `--border-bold`, and the offset-shadow help
 ```bash
 npm install
 npm run dev       # http://localhost:4321
-npm run build     # -> dist/
-npm run preview
+npm run build     # -> .vercel/output/ (pages in static/)
 ```
 
-No backend, no env vars required to run (mock/static content only). `PUBLIC_SITE_URL`
+No env vars required to run (the launch-notify form fails softly without `SUBSCRIBERS_TOKEN`). `PUBLIC_SITE_URL`
 overrides the canonical origin at build time (defaults to `https://vocele.app`).
 
 ## Pages

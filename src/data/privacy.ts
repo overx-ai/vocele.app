@@ -334,7 +334,7 @@ export const PRIVACY: LegalDocument = {
       title: 'Hearing when Vocele launches',
       content: `
         <p>Until Vocele is on the App Store, you can leave your email address on this website to hear when it
-        launches. We keep the address and the language of the page you used, and nothing else. We use them to send
+        launches. We keep the address and the language of the page you used; nothing else about you goes with them. We use them to send
         you one email, in that language, when the app launches, and for no other purpose. We do not add the address
         to your account or to any other list.</p>
         <p>We delete the list once the launch email has gone out. To be taken off it before then, write to

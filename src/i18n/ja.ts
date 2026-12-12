@@ -24,7 +24,6 @@ const ja: Copy = {
     cta: "リリース時にお知らせを受け取る",
     sub: "Vocele はまだ App Store にありません。メールアドレスを残していただければ、リリース当日に一度だけお知らせします。",
     label: "メールアドレス",
-    placeholder: "you@example.com",
     button: "お知らせを受け取る",
     done: "登録しました。Vocele のリリース時に一度だけメールでお知らせします。",
     failed: "送信できませんでした。1分ほどしてからもう一度お試しください。",

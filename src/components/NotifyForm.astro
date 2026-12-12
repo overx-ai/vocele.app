@@ -8,23 +8,23 @@ interface Props {
 }
 
 const { lang } = Astro.props;
-const n = useLang(lang).t.notify;
+const t = useLang(lang).t.notify;
 ---
-<div id={NOTIFY_POPOVER} popover class="notify" role="dialog" aria-modal="true" aria-labelledby="notify-title">
-  <button type="button" class="close" popovertarget={NOTIFY_POPOVER} popovertargetaction="hide" aria-label={n.close}>×</button>
-  <h2 id="notify-title">{n.cta}</h2>
-  <p class="sub">{n.sub}</p>
+<div id={NOTIFY_POPOVER} popover class="notify" role="dialog" aria-labelledby="notify-title">
+  <button type="button" class="close" popovertarget={NOTIFY_POPOVER} popovertargetaction="hide" aria-label={t.close}>×</button>
+  <h2 id="notify-title">{t.cta}</h2>
+  <p class="sub">{t.sub}</p>
   <form method="post" action="/notify">
     <input type="hidden" name="lang" value={lang} />
     <input type="hidden" name="from" value={Astro.url.pathname} />
     <label class="trap" aria-hidden="true">{HONEYPOT}<input type="text" name={HONEYPOT} tabindex="-1" autocomplete="off" /></label>
-    <label class="sr-only" for="notify-email">{n.label}</label>
-    <input id="notify-email" type="email" name="email" required autocomplete="email" placeholder={n.placeholder} />
-    <button type="submit">{n.button}</button>
+    <label class="sr-only" for="notify-email">{t.label}</label>
+    <input id="notify-email" type="email" name="email" required autocomplete="email" placeholder={t.label} />
+    <button type="submit">{t.button}</button>
   </form>
-  <p class="consent">{n.consent} <a href="/privacy#launch-list">{n.privacy}</a></p>
-  <p id={NOTIFIED} class="note" role="status">{n.done}</p>
-  <p id={NOTIFY_FAILED} class="note failed" role="alert">{n.failed}</p>
+  <p class="consent">{t.consent} <a href="/privacy#launch-list">{t.privacy}</a></p>
+  <p id={NOTIFIED} class="note done" role="status">{t.done}</p>
+  <p id={NOTIFY_FAILED} class="note failed" role="alert">{t.failed}</p>
 </div>
 
 <script>
@@ -49,7 +49,7 @@ const n = useLang(lang).t.notify;
   .note { display: none; margin: 16px 0 0; font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; }
   .note:target { display: block; }
   .failed { color: #ff9aa2; }
-  .notify:has(#notified:target) :is(.sub, form, .consent) { display: none; }
+  .notify:has(.done:target) :is(.sub, form, .consent) { display: none; }
   @media (max-width: 480px) {
     .notify { padding: 40px 20px 24px; }
     form { flex-direction: column; }

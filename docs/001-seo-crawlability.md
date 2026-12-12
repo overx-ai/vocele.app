@@ -24,7 +24,7 @@ Two consumers read it, so they can never disagree:
 | Consumer | Uses it for |
 |---|---|
 | `src/layouts/BaseLayout.astro` | `hasTwins(slug)` and `alternates(slug)` for hreflang |
-| `src/pages/sitemap.xml.ts` | generates `dist/sitemap.xml` at build (no `@astrojs/sitemap` — it crashed on astro@4.16) |
+| `src/pages/sitemap.xml.ts` | generates `sitemap.xml` at build (no `@astrojs/sitemap` — it crashed on astro@4.16) |
 
 **Locales** are defined in `src/i18n/locales.ts`; `LIVE_LANGS` decides what is published. Core pages render from
 `src/views/`, with thin routes in `src/pages/` for en and `src/pages/[lang]/` for the rest.
@@ -135,22 +135,20 @@ deployment before pointing DNS.
 ## Verification
 
 `npm run check` runs all of it: `astro check` (strict) then `tests/site.test.js`,
-which builds and asserts each invariant below against `dist/`. The greps are kept
+which builds and asserts each invariant below against `.vercel/output/static/`. The greps are kept
 here as the definition of what the tests check, not as a manual routine.
 
 ```bash
 npm run build
 # one canonical per page (0 on 404); hreflang only on translated pages
-find dist -name '*.html' -exec sh -c 'echo "$(grep -c "rel=\"canonical\"" "$1") $1"' _ {} \;
-grep -c hreflang dist/privacy/index.html   # 0
+find .vercel/output/static -name '*.html' -exec sh -c 'echo "$(grep -c "rel=\"canonical\"" "$1") $1"' _ {} \;
+grep -c hreflang .vercel/output/static/privacy/index.html   # 0
 # JSON-LD parses; WebSite only on the two homes
-python3 -c "import json,re,glob; [json.loads(m) for f in glob.glob('dist/**/*.html',recursive=True) for m in re.findall(r'<script type=\"application/ld\+json\">(.*?)</script>',open(f).read(),re.S)]; print('ld+json valid')"
+python3 -c "import json,re,glob; [json.loads(m) for f in glob.glob('.vercel/output/static/**/*.html',recursive=True) for m in re.findall(r'<script type=\"application/ld\+json\">(.*?)</script>',open(f).read(),re.S)]; print('ld+json valid')"
 # no /es/ trailing-slash internal links leaked into the HTML
-grep -rl 'href="/es/"' dist/ && echo FAIL || echo OK
-# production nginx behavior (relative 301, no loop, real 404s)
-docker run -d --name t -p 8899:80 -v "$PWD/nginx.conf:/etc/nginx/conf.d/default.conf:ro" -v "$PWD/dist:/usr/share/nginx/html:ro" nginx:1.27-alpine
-curl -sI http://localhost:8899/pricing/ | grep -i '^location'   # Location: /pricing (relative)
-docker rm -f t
+grep -rl 'href="/es/"' .vercel/output/static/ && echo FAIL || echo OK
+# production trailing-slash behaviour (vercel.json), against the live site or a preview deployment
+curl -sI https://vocele.app/pricing/ | grep -i '^location'   # Location: /pricing
 ```
 ```
 

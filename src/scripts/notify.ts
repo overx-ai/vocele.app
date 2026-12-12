@@ -27,7 +27,10 @@ if (pop) {
   if ([`#${NOTIFIED}`, `#${NOTIFY_FAILED}`].includes(location.hash)) pop.showPopover();
   else if (!wasShown()) {
     // Never on top of the cookie banner: wait until it has been answered.
-    const open = () => (consent && !consent.hidden ? setTimeout(open, DELAY_MS) : pop.matches(':popover-open') || pop.showPopover());
+    const open = () => {
+      if (consent && !consent.hidden) setTimeout(open, DELAY_MS);
+      else if (!pop.matches(':popover-open')) pop.showPopover();
+    };
     setTimeout(open, DELAY_MS);
   }
 }

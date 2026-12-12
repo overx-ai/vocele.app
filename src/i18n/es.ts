@@ -24,7 +24,6 @@ const es: Copy = {
     cta: "Avísame del lanzamiento",
     sub: "Vocele todavía no está en la App Store. Deja tu email y te escribiremos una sola vez, el día que salga.",
     label: "Correo electrónico",
-    placeholder: "tu@email.com",
     button: "Avísame",
     done: "Ya estás en la lista. Te escribiremos una vez, cuando salga Vocele.",
     failed: "No se pudo enviar. Inténtalo de nuevo en un minuto.",

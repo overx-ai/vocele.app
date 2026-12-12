@@ -144,7 +144,7 @@ const ARABIC = /\barabic\b|\b[áa]rabe\b|arabisch|\barabo\b|arabsk|арабск|
 
 test('no locale offers Arabic as a language to learn', () => {
   for (const [, p] of pages) {
-    if (/privacy|terms|dist\/vs\//.test(rel(p.file))) continue; // /vs pages describe competitors' catalogues
+    if (/privacy|terms|\/vs\//.test(rel(p.file))) continue; // /vs pages describe competitors' catalogues
     const text = withoutCode(p.html).replace(/<[^>]+>/g, ' ');
     assert.ok(!ARABIC.test(text), `${rel(p.file)} names Arabic: ${text.match(ARABIC)?.[0]}`);
   }
@@ -252,13 +252,11 @@ test('/notify is the only route that runs on the server (spec 003)', () => {
   assert.deepEqual(served, ['^\\/_image$', '^\\/notify$']);
 });
 
-test('before launch every home page carries the launch-notify pop-up', () => {
-  const site = readFileSync(path.join(ROOT, 'src/site.ts'), 'utf8');
-  if (!/APP_STORE_URL: string \| undefined = undefined;/.test(site)) return;
+test('every home page offers the launch-notify pop-up until the App Store badge links out', () => {
   for (const [url, { html }] of pages) {
-    if (!/^https:\/\/vocele\.app\/([a-z]{2})?$/.test(url)) continue;
+    if (!/^https:\/\/vocele\.app\/([a-z]{2})?$/.test(url) || /<a href="[^"]+" class="appstore-badge/.test(html)) continue;
     assert.match(html, /<div id="notify" popover/, `${url} has no notify pop-up`);
-    assert.match(html, /<form method="post" action="\/notify">/, `${url} has no notify form`);
+    assert.match(html, /<form method="post" action="\/notify"/, `${url} has no notify form`);
     assert.match(html, /<input type="hidden" name="lang" value="[a-z]{2}"/, `${url} form has no language`);
   }
 });

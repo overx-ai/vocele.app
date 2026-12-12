@@ -24,7 +24,6 @@ const it: Copy = {
     cta: "Avvisami al lancio",
     sub: "Vocele non è ancora sull’App Store. Lascia la tua email e ti scriveremo una sola volta, il giorno del lancio.",
     label: "Indirizzo email",
-    placeholder: "tu@esempio.it",
     button: "Avvisami",
     done: "Sei nella lista. Ti scriveremo una volta, quando Vocele arriverà.",
     failed: "Invio non riuscito. Riprova tra un minuto.",
