@@ -20,6 +20,18 @@ const pt: Copy = {
     switchLanguage: 'Mudar idioma',
   },
   badge: { line1: 'Baixar na' },
+  notify: {
+    cta: "Avise-me no lançamento",
+    sub: "O Vocele ainda não está na App Store. Deixe seu e-mail e vamos escrever uma única vez, no dia do lançamento.",
+    label: "Endereço de e-mail",
+    placeholder: "voce@exemplo.com",
+    button: "Avise-me",
+    done: "Você está na lista. Vamos escrever uma vez, quando o Vocele for lançado.",
+    failed: "Não foi possível enviar. Tente de novo em um minuto.",
+    consent: "Um único e-mail no lançamento, nada mais.",
+    privacy: "Privacidade",
+    close: "Fechar",
+  },
   consent: {
     label: 'Escolha de cookies',
     text: 'Queremos medir as visitas para melhorar este site. Nada é medido se você não aceitar.',

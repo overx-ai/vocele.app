@@ -2,7 +2,7 @@
 
 How vocele-web stays "super crawlable" across both locales, and the non-obvious
 rules that keep it that way. Read this before touching `BaseLayout.astro`,
-`nginx.conf`, or adding a page.
+`vercel.json`, or adding a page. (The site is on Vercel since spec 003; the nginx sections below are history.)
 
 **Related:** [README](../README.md) (stack + deploy), `src/site-pages.ts`
 (the manifest everything below reads from).

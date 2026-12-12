@@ -13,6 +13,7 @@
     "check": "npm run lint && npm test"
   },
   "dependencies": {
+    "@astrojs/vercel": "^7.8.2",
     "astro": "^4.16.0"
   },
   "devDependencies": {

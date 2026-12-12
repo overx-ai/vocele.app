@@ -2,6 +2,8 @@
 import { useLang } from '../i18n';
 import { liveLocales } from '../i18n/locales';
 import { downloadPath, localePath, switchPath } from '../site-pages';
+import { APP_STORE_URL } from '../site';
+import { NOTIFY_POPOVER } from '../server/notify.mjs';
 import type { Lang } from '../data/types';
 
 export interface Props {
@@ -63,7 +65,11 @@ const nav = [
           ))}
         </ul>
       </details>
-      <a href={downloadPath(lang)} class="cta">{t.nav.getApp} <span aria-hidden="true">↗</span></a>
+      {APP_STORE_URL ? (
+        <a href={downloadPath(lang)} class="cta">{t.nav.getApp} <span aria-hidden="true">↗</span></a>
+      ) : (
+        <button type="button" popovertarget={NOTIFY_POPOVER} class="cta">{t.notify.button}</button>
+      )}
     </div>
   </div>
 </header>
@@ -179,6 +185,7 @@ const nav = [
     white-space: nowrap;
   }
   .cta:hover { background: var(--grad-talk-to); color: #fff; }
+  button.cta { border: 0; cursor: pointer; }
 
   @media (max-width: 760px) {
     .main-nav { display: none; }

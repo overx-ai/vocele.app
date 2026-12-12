@@ -20,6 +20,18 @@ const pl: Copy = {
     switchLanguage: 'Zmień język',
   },
   badge: { line1: 'Pobierz w' },
+  notify: {
+    cta: "Powiadom mnie o premierze",
+    sub: "Vocele nie ma jeszcze w App Store. Zostaw e-mail, a napiszemy raz, w dniu premiery.",
+    label: "Adres e-mail",
+    placeholder: "ty@przyklad.pl",
+    button: "Powiadom mnie",
+    done: "Jesteś na liście. Napiszemy raz, gdy Vocele będzie dostępne.",
+    failed: "Nie udało się wysłać. Spróbuj ponownie za minutę.",
+    consent: "Jeden e-mail w dniu premiery, nic więcej.",
+    privacy: "Prywatność",
+    close: "Zamknij",
+  },
   consent: {
     label: 'Wybór dotyczący cookies',
     text: 'Chcemy mierzyć odwiedziny, żeby ulepszać tę stronę. Bez Twojej zgody niczego nie mierzymy.',

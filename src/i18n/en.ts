@@ -26,6 +26,18 @@ const en = {
     switchLanguage: 'Switch language',
   },
   badge: { line1: 'Download on the' },
+  notify: {
+    cta: "Get notified at launch",
+    sub: "Vocele isn't on the App Store yet. Leave your email and we'll write once, the day it launches.",
+    label: "Email address",
+    placeholder: "you@example.com",
+    button: "Notify me",
+    done: "You're on the list. We'll email you once, when Vocele launches.",
+    failed: "That didn't go through. Please try again in a minute.",
+    consent: "One email at launch, nothing else.",
+    privacy: "Privacy",
+    close: "Close",
+  },
   consent: {
     label: 'Cookie choice',
     text: "We'd like to measure visits to improve this site. Nothing is measured unless you accept.",

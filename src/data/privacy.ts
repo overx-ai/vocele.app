@@ -42,7 +42,7 @@ const REPRESENTATIVE_ROWS = REPRESENTATIVES.map(([role, who]) => `<li><strong>${
 const ALL_IDS = [
   'who-we-are', 'representatives', 'app-store-labels', 'not-collected', 'account', 'learning-profile', 'voice',
   'conversations', 'ai-processing', 'automated-decisions', 'progress', 'public', 'purchases', 'support',
-  'diagnostics', 'attribution', 'website', 'legal-bases', 'recipients', 'transfers', 'retention', 'deletion',
+  'diagnostics', 'attribution', 'website', 'launch-list', 'legal-bases', 'recipients', 'transfers', 'retention', 'deletion',
   'security', 'children', 'rights', 'us-privacy', 'signals', 'changes', 'contact',
 ] as const;
 const IDS = ALL_IDS.filter((id) => id !== 'representatives' || REPRESENTATIVES.length > 0);
@@ -146,7 +146,8 @@ export const PRIVACY: LegalDocument = {
           <li>an identifier for your device and the device's name, to keep your sessions secure.</li>
         </ul>
         <p>We use these to run your account, to sign you in on your devices and to contact you about the service.
-        We do not send marketing email. Signing in is covered by ${externalLink(EXTERNAL.applePrivacy, "Apple's Privacy Policy")}
+        We do not send marketing email; the one launch email in ${ref('launch-list')} goes only to addresses left
+        for it. Signing in is covered by ${externalLink(EXTERNAL.applePrivacy, "Apple's Privacy Policy")}
         or ${externalLink(EXTERNAL.googlePrivacy, "Google's Privacy Policy")}, whichever you use.</p>`,
     },
     'learning-profile': {
@@ -329,6 +330,18 @@ export const PRIVACY: LegalDocument = {
         <p>This website runs no analytics and sets no cookies. Our hosting provider receives your IP address and basic
         details of each visit to deliver the page and protect the site.</p>`,
     },
+    'launch-list': {
+      title: 'Hearing when Vocele launches',
+      content: `
+        <p>Until Vocele is on the App Store, you can leave your email address on this website to hear when it
+        launches. We keep the address and the language of the page you used, and nothing else. We use them to send
+        you one email, in that language, when the app launches, and for no other purpose. We do not add the address
+        to your account or to any other list.</p>
+        <p>We delete the list once the launch email has gone out. To be taken off it before then, write to
+        ${mailto()} from the address you left.</p>
+        <p>The sign-up box opens by itself once. To keep it from opening again, this website remembers in your browser
+        that it has shown it. That note stays on your device and is never sent to us.</p>`,
+    },
     'legal-bases': {
       title: 'Why we are allowed to use your data',
       content: `
@@ -348,6 +361,7 @@ export const PRIVACY: LegalDocument = {
           ['Country from your IP address', 'Legitimate interests: leaderboards and protecting the service'],
           ['The sign-in fingerprint after deletion', 'Legitimate interests: stopping the free allowance being claimed again and again'],
           ['Attribution and the advertising identifier', 'Consent: the switch in My Data, and Apple\'s tracking prompt'],
+          ['The launch email list', 'Consent: you leave your address for it, and can ask us to remove it'],
           ...(ANALYTICS ? [['Website analytics', 'Consent: we measure visits to this website only with your consent']] : []),
           ['Answering lawful requests, tax and accounting records', 'Legal obligation'],
         ])}
@@ -401,6 +415,7 @@ export const PRIVACY: LegalDocument = {
           ['Exercise history', `Up to ${RETENTION.exerciseHistoryDays} days`],
           ['Support and feedback messages', `Up to ${RETENTION.supportMonths} months`],
           ['Crash reports, performance and usage events', `Up to ${RETENTION.diagnosticsMonths} months`],
+          ['The launch email list', 'Until the launch email is sent, or until you ask us to remove you'],
           ...(ANALYTICS ? [['Website analytics', `No longer than ${RETENTION.websiteAnalyticsMonths} months`]] : []),
           ['Purchase records', 'As long as tax and accounting law requires, pseudonymised'],
         ])}

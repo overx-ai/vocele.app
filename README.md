@@ -25,10 +25,9 @@ The entire point of this site is SEO and perfect crawler/AI-answer-engine render
 A client-rendered SPA is the wrong tool for that (it ships an empty `<div id="root">`
 and needs a separate prerender proxy to be indexable). Astro static emits real HTML
 per URL, so Google, Bing, GPTBot, PerplexityBot, and ClaudeBot get everything with no
-JS execution and no Rendertron. It still **deploys identically** to the SPAs — `npm run
-build` → static `dist/` → nginx — so the only real difference is the build tool. Per
-the `apps/README.md` instruction to document divergence from the established shape,
-that's the divergence: **build tool only, chosen for SEO; deploy model unchanged.**
+JS execution and no Rendertron. It deploys to Vercel
+(`git push origin master`); every page is prerendered and the one server route is the launch-notify form's POST
+(spec 003).
 
 (There is a separate copy of this site in the iOS app repo at
 `ios-claude-hello/website`. Treat **this** one as canonical — the deploy pipeline lives
@@ -103,42 +102,14 @@ they can't drift. Register every new page there.
 - `public/llms.txt` structured summary for AI assistants
 - `sitemap.xml` **generated at build** by `src/pages/sitemap.xml.ts` from the manifest
   (no `@astrojs/sitemap` — it crashed on astro@4.16; see `astro.config.mjs`)
-- `nginx.conf` 301s trailing slashes to the non-trailing canonical form — **do not
-  re-add `$uri/` to `try_files`** (causes a redirect loop; see the doc)
+- `vercel.json` (`cleanUrls`, `trailingSlash: false`) 301s trailing slashes to the non-trailing canonical form
 
-## Deploy (Docker → nginx, same as other apps/)
+## Deploy
 
-```bash
-docker build -t vocele-web --build-arg PUBLIC_SITE_URL=https://vocele.app .
-docker run -p 8080:80 vocele-web
-```
-
-The image is a static `dist/` served by nginx (`nginx.conf`), no SPA fallback — a
-missing path is a real 404 (correct crawler signal). The 404 page itself
-client-redirects humans to the locale-appropriate home (`/es/...` → `/es`, else
-`/`) — that logic lives in `src/pages/404.astro`, NOT in nginx, so it survives a
-move to Vercel / Cloudflare Pages / GitHub Pages unchanged. Trailing slashes 301
-to the non-trailing canonical form (nginx; re-create per provider on migration —
-see [docs/001-seo-crawlability.md](docs/001-seo-crawlability.md#provider-migration-notes)).
-
-### To wire into CI/CD + cluster (not done here — touches shared infra)
-
-This app is **not yet** hooked into the pipeline. To deploy it via the existing
-GitHub Actions → Scaleway → Flux flow, add (in a reviewed change):
-
-1. **`.github/workflows/build-and-push.yaml`** — add `apps/vocele-web/**` to the
-   `paths:` triggers and add `vocele-web` to the build matrix (note: this is a Node/
-   nginx image, not the Python `uv` build the matrix assumes — it may need a matrix
-   branch or a dedicated job, since the shared-wheel/pytest steps don't apply).
-2. **`infra-config/k8s/apps/vocele-web/`** — Deployment + Service + IngressRoute. This
-   is a **public website on its own domain** (`vocele.app`), not an `api.overx.ai`
-   path-prefixed service, so it needs its own `Host(\`vocele.app\`)` IngressRoute and a
-   TLS cert, not the `/api/v1/<svc>` routing convention the READMEs describe.
-3. **Image automation** — add the `vocele-web` ImageRepository/ImagePolicy entry if you
-   want Flux auto-deploys on new tags.
-
-Because #2 spans a new public domain + TLS, do it as its own reviewed PR rather than
-folding it into an unrelated change.
+`git push origin master` → Vercel builds and serves it (setup in
+[docs/002-deployment.md](docs/002-deployment.md)). No SPA fallback: a missing path is a real 404, and
+`src/pages/404.astro` client-redirects humans to the locale-appropriate home. The launch-notify form needs the
+`SUBSCRIBERS_TOKEN` env var on the Vercel project (spec 003).
 
 ## Pre-launch checklist (content, not infra)
 

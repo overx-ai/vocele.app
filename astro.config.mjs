@@ -1,9 +1,9 @@
-import { defineConfig } from 'astro/config';
+import { defineConfig, passthroughImageService } from 'astro/config';
+import vercel from '@astrojs/vercel/serverless';
 
-// Vocele marketing site — static output only (no server runtime, no SSR/hydration
-// complexity). Every route is plain, pre-rendered HTML at build time: fastest possible
-// path for Google + AI crawlers (Perplexity, ChatGPT browsing, Google AI Overviews) to
-// read full content with zero JS execution required.
+// Vocele marketing site — every page is plain, pre-rendered HTML at build time: fastest
+// possible path for Google + AI crawlers to read full content with zero JS execution.
+// Hybrid only for src/pages/notify.ts (spec 003), the one route that runs as a Vercel function.
 //
 // Note: deliberately NOT using @astrojs/sitemap — it crashed at build time with this
 // Astro version (an internal route-API mismatch between astro@4.16 and
@@ -11,10 +11,12 @@ import { defineConfig } from 'astro/config';
 // route manifest in src/site-pages.ts — same source that drives the <head> hreflang, so
 // the two can't drift, and it can never break on a future upgrade.
 export default defineConfig({
-  // Build-time origin; overridable via PUBLIC_SITE_URL (Dockerfile ARG) for staging.
+  // Build-time origin; overridable via PUBLIC_SITE_URL for staging.
   site: process.env.PUBLIC_SITE_URL || 'https://vocele.app',
-  output: 'static',
+  output: 'hybrid',
+  adapter: vercel(),
   trailingSlash: 'never',
+  image: { service: passthroughImageService(), endpoint: './src/server/no-image.ts' },
   build: {
     inlineStylesheets: 'always', // no extra CSS request on first paint
   },

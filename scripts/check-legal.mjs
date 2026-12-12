@@ -4,7 +4,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
-const DIST = path.join(ROOT, 'dist');
+const DIST = path.join(ROOT, '.vercel/output/static');
 const source = (rel) => readFileSync(path.join(ROOT, rel), 'utf8');
 const FACTS = source('src/data/facts.ts');
 // A string constant's value in src/data/facts.ts, or undefined when its declaration is missing.
@@ -38,7 +38,7 @@ const copyOf = (html) =>
   html.replace(/<style\b[\s\S]*?<\/style>/g, '').replace(INLINE_MODULE, '').replace(/<script\b(?![^>]*application\/ld\+json)[^>]*>[\s\S]*?<\/script>/g, '');
 
 if (!existsSync(path.join(DIST, 'privacy', 'index.html'))) {
-  console.error('check-legal: dist/ has no /privacy, run `astro build` first');
+  console.error('check-legal: .vercel/output/static has no /privacy, run `astro build` first');
   process.exit(1);
 }
 
@@ -227,7 +227,7 @@ for (const [where, text] of copyPages) {
 const PRIVACY_IDS = [
   'who-we-are', ...(REPRESENTED ? ['representatives'] : []), 'app-store-labels', 'not-collected', 'account',
   'learning-profile', 'voice', 'conversations', 'ai-processing', 'automated-decisions', 'progress', 'public',
-  'purchases', 'support', 'diagnostics', 'attribution', 'website', 'legal-bases', 'recipients', 'transfers',
+  'purchases', 'support', 'diagnostics', 'attribution', 'website', 'launch-list', 'legal-bases', 'recipients', 'transfers',
   'retention', 'deletion', 'security', 'children', 'rights', 'us-privacy', 'signals', 'changes', 'contact',
 ];
 const TERMS_IDS = [

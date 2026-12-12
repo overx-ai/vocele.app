@@ -1,4 +1,4 @@
-// SEO invariants, asserted against dist/ after a build. These are the checks that
+// SEO invariants, asserted against the static build (.vercel/output/static). These are the checks that
 // used to live as copy-paste greps in docs/001 § Verification.
 //
 // They read the built HTML, not the source, because every failure this guards
@@ -12,7 +12,7 @@ import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
-const DIST = path.join(ROOT, 'dist');
+const DIST = path.join(ROOT, '.vercel/output/static');
 const ORIGIN = 'https://vocele.app';
 
 const pages = new Map(); // absolute url -> { file, html }
@@ -24,7 +24,7 @@ const walk = (dir) =>
     return statSync(p).isDirectory() ? walk(p) : p.endsWith('.html') ? [p] : [];
   });
 
-// dist/blog/foo/index.html -> https://vocele.app/blog/foo  (home -> .../)
+// blog/foo/index.html -> https://vocele.app/blog/foo  (home -> .../)
 const urlOf = (file) => {
   const rel = path.relative(DIST, file).replace(/(^|\/)index\.html$/, '');
   return rel === '' ? `${ORIGIN}/` : `${ORIGIN}/${rel}`;
@@ -243,5 +243,22 @@ test('plan pages quote only approved prices, and every plan price', () => {
       assert.ok([...prices, ...TUTOR_PRICES[lang]].includes(price), `${rel(page.file)} quotes ${price}, which is not an approved price`);
     }
     for (const price of prices) assert.ok(quoted.includes(price), `${rel(page.file)} never quotes ${price}`);
+  }
+});
+
+test('/notify is the only route that runs on the server (spec 003)', () => {
+  const config = JSON.parse(readFileSync(path.join(ROOT, '.vercel/output/config.json'), 'utf8'));
+  const served = config.routes.filter((r) => r.dest && !r.dest.startsWith('/')).map((r) => r.src).sort();
+  assert.deepEqual(served, ['^\\/_image$', '^\\/notify$']);
+});
+
+test('before launch every home page carries the launch-notify pop-up', () => {
+  const site = readFileSync(path.join(ROOT, 'src/site.ts'), 'utf8');
+  if (!/APP_STORE_URL: string \| undefined = undefined;/.test(site)) return;
+  for (const [url, { html }] of pages) {
+    if (!/^https:\/\/vocele\.app\/([a-z]{2})?$/.test(url)) continue;
+    assert.match(html, /<div id="notify" popover/, `${url} has no notify pop-up`);
+    assert.match(html, /<form method="post" action="\/notify">/, `${url} has no notify form`);
+    assert.match(html, /<input type="hidden" name="lang" value="[a-z]{2}"/, `${url} form has no language`);
   }
 });

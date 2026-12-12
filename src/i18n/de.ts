@@ -20,6 +20,18 @@ const de: Copy = {
     switchLanguage: 'Sprache wechseln',
   },
   badge: { line1: 'Laden im' },
+  notify: {
+    cta: "Zum Start benachrichtigen",
+    sub: "Vocele ist noch nicht im App Store. Hinterlass deine E-Mail, und wir schreiben dir einmal, am Tag des Starts.",
+    label: "E-Mail-Adresse",
+    placeholder: "du@beispiel.de",
+    button: "Benachrichtigen",
+    done: "Du stehst auf der Liste. Wir schreiben dir einmal, wenn Vocele startet.",
+    failed: "Das hat nicht geklappt. Bitte versuch es in einer Minute noch einmal.",
+    consent: "Eine E-Mail zum Start, sonst nichts.",
+    privacy: "Datenschutz",
+    close: "Schließen",
+  },
   consent: {
     label: 'Cookie-Auswahl',
     text: 'Wir würden gern die Besuche messen, um diese Website zu verbessern. Ohne deine Zustimmung wird nichts gemessen.',

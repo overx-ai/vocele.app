@@ -5,7 +5,7 @@ import Clip from '../components/Clip.astro';
 import { useLang } from '../i18n';
 import { postsFor } from '../blog-posts';
 import { localePath } from '../site-pages';
-import { ORG, jsonLd, rowNumber, softwareApp } from '../site';
+import { APP_STORE_URL, ORG, jsonLd, rowNumber, softwareApp } from '../site';
 import type { Lang } from '../data/types';
 
 const HOME_ARTICLES = 3;
@@ -204,7 +204,7 @@ const topics = ([
         <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
       </div>
       <h2 class="cta-title"><Clip parts={h.ctaTitle} class="clip-talk" /></h2>
-      <p class="cta-sub">{h.ctaSub}</p>
+      <p class="cta-sub">{APP_STORE_URL ? h.ctaSub : t.notify.sub}</p>
       <AppStoreBadge lang={lang} variant="light" />
     </div>
   </section>

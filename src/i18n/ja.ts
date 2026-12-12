@@ -20,6 +20,18 @@ const ja: Copy = {
     switchLanguage: '言語を切り替える',
   },
   badge: { line1: 'ダウンロードは' },
+  notify: {
+    cta: "リリース時にお知らせを受け取る",
+    sub: "Vocele はまだ App Store にありません。メールアドレスを残していただければ、リリース当日に一度だけお知らせします。",
+    label: "メールアドレス",
+    placeholder: "you@example.com",
+    button: "お知らせを受け取る",
+    done: "登録しました。Vocele のリリース時に一度だけメールでお知らせします。",
+    failed: "送信できませんでした。1分ほどしてからもう一度お試しください。",
+    consent: "リリース時のメール1通のみ。それ以外は送りません。",
+    privacy: "プライバシー",
+    close: "閉じる",
+  },
   consent: {
     label: 'Cookieの選択',
     text: 'サイト改善のため、アクセスを計測させてください。同意いただかない限り、計測は行いません。',

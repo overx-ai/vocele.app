@@ -29,8 +29,8 @@ Vercel won.
 ```
 This re-creates nginx's trailing-slash 301 (`/pricing/` → `/pricing`) — the one
 piece of canonicalization that is the host's job, not the HTML's. Vercel also
-serves `dist/404.html` automatically. `nginx.conf` + `Dockerfile` remain in the
-repo but are unused by Vercel.
+serves `404.html` automatically. The Docker/nginx image was retired with spec 003, which made the build hybrid
+(`@astrojs/vercel`): `/notify` runs as a function and needs `SUBSCRIBERS_TOKEN` in the project's env.
 
 ## DNS (Namecheap)
 

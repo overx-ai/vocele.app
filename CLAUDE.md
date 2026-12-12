@@ -1,16 +1,25 @@
 # vocele-web
 
-Marketing site for Vocele (vocele.app) — Astro 4 static output served as plain
-HTML. SEO/GEO is the entire point of this app. Full reference:
+Marketing site for Vocele (vocele.app) — Astro 4, every page prerendered as plain
+HTML, on Vercel. SEO/GEO is the entire point of this app. Full reference:
 [docs/001-seo-crawlability.md](docs/001-seo-crawlability.md).
 
 ## Tech Stack
-- Astro 4, `output: 'static'`, `trailingSlash: 'never'` — zero client JS
-  (two exceptions: the 404 page's locale-aware redirect script, and the cookie
+- Astro 4, `output: 'hybrid'` with `@astrojs/vercel/serverless`, `trailingSlash: 'never'`. Every page is
+  prerendered; only `src/pages/notify.ts` (spec 003, the launch-notify form's POST) runs as a Vercel function, beside
+  Astro's `/_image`, pointed at a 404 stub (`src/server/no-image.ts`). The build writes `.vercel/output/`
+  (`static/` is what the tests and `check-legal` read, `config.json` the function routes). Zero client JS
+  (three exceptions: the 404 page's locale-aware redirect script, the cookie
   consent module `src/scripts/consent.ts`, which loads GA4 only after Accept —
-  Consent Mode v2, Global Privacy Control = Reject, prod builds only)
-- Served today by nginx in Docker; **hosting will likely move to Vercel /
-  Cloudflare Pages / GitHub Pages**
+  Consent Mode v2, Global Privacy Control = Reject, prod builds only — and `src/scripts/notify.ts`, spec 003)
+- Vercel only (spec 003 retired the Docker/nginx image). Trailing-slash 301s are `vercel.json`'s.
+- **Launch-notify pop-up (spec 003)** while `APP_STORE_URL` is unset: `NotifyForm.astro` is a native `popover` on every
+  page (`BaseLayout`); the header CTA and every `AppStoreBadge` are buttons that open it ("Get notified at launch").
+  `src/scripts/notify.ts` opens it by itself once per browser (owner, 2026-12-12) after `DELAY_MS`, never over the
+  cookie banner (`localStorage` `vocele.notify.shown`, `/privacy#launch-list` says so), and on the redirect's hash. `/notify` (`src/server/notify.mjs`, plain JS so `node --test`
+  imports it) posts the address to the shared subscriber service (tenant `vocele`, token in Vercel env
+  `SUBSCRIBERS_TOKEN`, read at runtime) and 303s back to the sending page (`from`, same-site paths only) `#notified` / `#notify-failed`, shown by CSS
+  `:target`. Single opt-in; `/privacy#launch-list` covers it. Setting `APP_STORE_URL` brings the badges back.
 
 ## Critical Conventions
 - **Register every page in `src/site-pages.ts`** (blog articles in
@@ -34,12 +43,8 @@ HTML. SEO/GEO is the entire point of this app. Full reference:
   in `global.css` still mirror the app; the display/border/shadow tokens are web-only.
   **Light-only (v1)** — no dark tokens. Don't "fix" this back to the app's rounded/
   soft-shadow language. Full rationale in README "Design system — Bold Poster".
-- **Do NOT add behavior to nginx.conf** (user decision 2026-07-11): hosting is
-  moving to a static provider, so URL behavior belongs in the HTML/pages where
-  every host honors it (e.g. the 404 page's client redirect). Per-provider
-  config (trailing-slash) is tabled in docs/001 § Provider migration notes.
-- Never re-add `$uri/` to nginx `try_files` — it makes nginx 301 `/pricing` →
-  `/pricing/`, which fights canonicalization and loops.
+- URL behaviour belongs in the HTML/pages where every host honors it (e.g. the 404 page's client redirect), not in
+  host config beyond `vercel.json`'s trailing-slash rule (user decision 2026-07-11).
 - `og:image:width/height` in BaseLayout are hardcoded to match
   `public/og-image.jpg` (1200×675) — change both together.
 - **Legal pages are data, not markup.** `/privacy`, `/terms` and `/fair-use` (+ `/es/fair-use`) render from
@@ -68,8 +73,7 @@ HTML. SEO/GEO is the entire point of this app. Full reference:
   to be manual greps (sitemap/build parity, canonical, hreflang, trailing-slash
   links, JSON-LD, the AASA, the content fence, plan prices). Adding a page without
   registering it in `src/site-pages.ts` fails the first test.
-- Full link check: run the crawl_404.py pattern (scratchpad) against
-  `docker run -p 8899:80` with nginx.conf + dist mounted.
+- Full link check: run the crawl_404.py pattern (scratchpad) against the Vercel preview deployment.
 - Deploy: `git push origin master` → Vercel auto-builds (no separate step, no CI
   config). Host/DNS/GSC/GA4 setup in [docs/002-deployment.md](docs/002-deployment.md).
 

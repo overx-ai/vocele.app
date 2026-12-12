@@ -1,0 +1,58 @@
+---
+import { useLang } from '../i18n';
+import { HONEYPOT, NOTIFIED, NOTIFY_FAILED, NOTIFY_POPOVER } from '../server/notify.mjs';
+import type { Lang } from '../data/types';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const n = useLang(lang).t.notify;
+---
+<div id={NOTIFY_POPOVER} popover class="notify" role="dialog" aria-modal="true" aria-labelledby="notify-title">
+  <button type="button" class="close" popovertarget={NOTIFY_POPOVER} popovertargetaction="hide" aria-label={n.close}>×</button>
+  <h2 id="notify-title">{n.cta}</h2>
+  <p class="sub">{n.sub}</p>
+  <form method="post" action="/notify">
+    <input type="hidden" name="lang" value={lang} />
+    <input type="hidden" name="from" value={Astro.url.pathname} />
+    <label class="trap" aria-hidden="true">{HONEYPOT}<input type="text" name={HONEYPOT} tabindex="-1" autocomplete="off" /></label>
+    <label class="sr-only" for="notify-email">{n.label}</label>
+    <input id="notify-email" type="email" name="email" required autocomplete="email" placeholder={n.placeholder} />
+    <button type="submit">{n.button}</button>
+  </form>
+  <p class="consent">{n.consent} <a href="/privacy#launch-list">{n.privacy}</a></p>
+  <p id={NOTIFIED} class="note" role="status">{n.done}</p>
+  <p id={NOTIFY_FAILED} class="note failed" role="alert">{n.failed}</p>
+</div>
+
+<script>
+  import '../scripts/notify';
+</script>
+
+<style>
+  .notify { width: min(560px, calc(100vw - 32px)); margin: auto; padding: 40px 32px 32px; border: 2px solid var(--color-ink); background: var(--color-ink); color: #f5f5f7; box-shadow: 8px 8px 0 var(--grad-talk-to); }
+  .notify::backdrop { background: rgb(28 28 30 / 0.6); }
+  .close { position: absolute; top: 8px; right: 12px; border: 0; background: none; color: #f5f5f7; font-size: 2rem; line-height: 1; cursor: pointer; padding: 4px 8px; }
+  h2 { margin: 0 0 12px; font-family: var(--font-display); font-weight: 800; font-size: 1.75rem; line-height: 1.05; text-transform: uppercase; }
+  .sub { margin: 0 0 24px; color: #b8b8bd; font-size: 1.0625rem; }
+  form { display: flex; border: 2px solid #fff; background: #fff; }
+  input[type='email'] { flex: 1; min-width: 0; border: 0; padding: 16px 18px; font: inherit; font-size: 1.0625rem; color: var(--color-ink); background: #fff; }
+  input[type='email']:focus-visible { outline: 3px solid var(--grad-talk-to); outline-offset: -3px; }
+  form button { border: 0; border-left: 2px solid var(--color-ink); padding: 0 24px; font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-transform: uppercase; background: var(--color-ink); color: #fff; cursor: pointer; }
+  form button:hover, form button:focus-visible { background: var(--grad-talk-to); }
+  .trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .consent { margin: 16px 0 0; font-size: 0.875rem; color: #b8b8bd; }
+  .consent a { color: inherit; text-decoration: underline; }
+  .note { display: none; margin: 16px 0 0; font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; }
+  .note:target { display: block; }
+  .failed { color: #ff9aa2; }
+  .notify:has(#notified:target) :is(.sub, form, .consent) { display: none; }
+  @media (max-width: 480px) {
+    .notify { padding: 40px 20px 24px; }
+    form { flex-direction: column; }
+    form button { border-left: 0; border-top: 2px solid var(--color-ink); padding: 14px; }
+  }
+</style>

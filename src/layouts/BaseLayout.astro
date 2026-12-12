@@ -5,10 +5,11 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ConsentBanner from '../components/ConsentBanner.astro';
+import NotifyForm from '../components/NotifyForm.astro';
 import { useLang } from '../i18n';
 import { DEFAULT_LANG, localeOf } from '../i18n/locales';
 import { alternates, hasTwins, localePath, localesOf } from '../site-pages';
-import { jsonLd, jsonLdScript, siteOrigin } from '../site';
+import { APP_STORE_URL, jsonLd, jsonLdScript, siteOrigin } from '../site';
 import type { Lang } from '../data/types';
 import '../styles/global.css';
 
@@ -124,5 +125,6 @@ const allStructuredData = [...websiteSchema, ...structuredData];
   </main>
   <Footer lang={lang} />
   <ConsentBanner lang={lang} />
+  {!APP_STORE_URL && <NotifyForm lang={lang} />}
 </body>
 </html>
