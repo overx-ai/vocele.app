@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev --host 0.0.0.0",
-    "build": "astro build",
+    "build": "astro build && node scripts/vercel-runtime.mjs",
     "lint": "astro check",
     "test": "astro build && node --test tests/ && node scripts/check-legal.mjs",
     "check:legal": "node scripts/check-legal.mjs",
