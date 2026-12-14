@@ -46,3 +46,11 @@ optimieren (außer technisch), nutzen (gestapelt, "nutze die Möglichkeit"), erm
 
 ## Vocele fence, in German
 Never: "unbegrenzt", "grenzenlos", "ohne Limit", "Geld-zurück-Garantie", "90 Tage", "fließend in X Wochen", any named speech or model vendor, any user count or testimonial, "Arabisch lernen".
+
+## Mechanical (slop-check.py)
+- regex: (?i)\bunbegrenzt|grenzenlos|ohne limit\b
+- regex: (?i)\bstudien zeigen\b
+- regex: (?i)\b(tauche|tauch|taucht) .{0,20}\bein\b
+- regex: (?i)\bnahtlos|mühelos|kinderleicht|im handumdrehen|bahnbrechend|revolutionär|gamechanger\b
+- regex: (?i)\bkennst du das\?|hast du dich jemals gefragt|stell dir vor\b
+- regex: (?i)\bam ende des tages|das macht sinn|zusammenfassend lässt sich sagen|in diesem artikel erfährst du\b

@@ -286,6 +286,16 @@ export const BLOG_POSTS: BlogPost[] = [
     category: { label: "Aussprache", gradient: 'accent' },
   },
   {
+    slug: "blog/angst-englisch-zu-sprechen",
+    locale: 'de',
+    title: "Angst, Englisch zu sprechen: Ursachen und ein Stufenplan",
+    cardTitle: "Angst, Englisch zu sprechen?",
+    description:
+      "Angst, Englisch zu sprechen? Woher sie kommt, welche Situation sie auslöst und ein Stufenplan in sechs Schritten, mit Sätzen für den Blackout.",
+    datePublished: '2026-12-14',
+    category: { label: "Sprechen", gradient: 'talk' },
+  },
+  {
     slug: "blog/je-comprends-l-anglais-mais-je-n-arrive-pas-a-parler",
     locale: 'fr',
     title: "Je comprends l’anglais mais je n’arrive pas à parler",

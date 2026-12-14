@@ -1,0 +1,116 @@
+---
+import ArticleLayout from '../../../layouts/ArticleLayout.astro';
+import { PRICES } from '../../../data/prices';
+
+const { core, fluency, meta } = PRICES.de.display;
+
+const faq = [
+  {
+    q: 'Ist es normal, Angst zu haben, Englisch zu sprechen?',
+    a: 'Ja. In einer Studie von 1986 mit 75 Studierenden in Spanisch-Anfängerkursen gab knapp die Hälfte an, in Panik zu geraten, wenn sie unvorbereitet sprechen sollten. Wer in der eigenen Sprache souverän ist, merkt in der Fremdsprache plötzlich, wie wenig er von sich zeigen kann. Das verunsichert fast jeden.',
+  },
+  {
+    q: 'Warum fällt mir Englischsprechen vor Deutschen schwerer als vor Muttersprachlern?',
+    a: 'Weil du bei Deutschen glaubst, dass sie jeden Fehler bemerken und deinen Akzent einordnen können. Muttersprachler achten eher auf den Inhalt. Achte im nächsten Meeting einmal bewusst darauf, wie die anderen sprechen. Du wirst Fehler hören, die niemanden stören.',
+  },
+  {
+    q: 'Wie lange dauert es, bis die Sprechangst weg ist?',
+    a: 'Eine feste Dauer gibt es nicht, und ganz weg ist sie bei vielen nie. Realistisch ist, dass sie dich nicht mehr am Sprechen hindert. Mit dem Stufenplan oben kannst du messen, ob du vorankommst: Auf welcher Stufe schaffst du es heute ohne Abbruch, auf welcher vor vier Wochen?',
+  },
+  {
+    q: 'Hilft eine KI-App gegen die Angst vor dem Englischsprechen?',
+    a: 'Sie kann eine Stufe sein. Du sprichst laut, bekommst eine Antwort und Korrekturen, und kein Mensch hört zu. Den Moment, in dem ein echter Mensch auf deine Antwort wartet, ersetzt sie nicht. Deshalb gehört sie in die Mitte des Plans, nicht ans Ende.',
+  },
+];
+---
+<ArticleLayout slug="blog/angst-englisch-zu-sprechen" faq={faq}>
+  <p>
+    <strong>Kurze Antwort:</strong> Die Angst, Englisch zu sprechen, ist meist Angst davor, bewertet zu werden, und seltener ein Mangel an Englischkenntnissen. Sie wird kleiner, wenn du oft dort sprichst, wo ein Fehler wenig kostet, und dich Stufe für Stufe zu schwierigeren Gesprächen vorarbeitest. Fang heute mit fünf Minuten lautem Selbstgespräch an, und leg dir Sätze für Denkpausen zurecht.
+  </p>
+
+  <p>
+    Wie verbreitet das ist, zeigt eine grundlegende Studie zum Thema. Elaine Horwitz, Michael Horwitz und Joann Cope befragten 1986 insgesamt 75 Studierende zwischen 18 und 27 Jahren in vier Spanisch-Anfängerkursen der University of Texas. Zwei Drittel (65 Prozent) widersprachen dem Satz „I don't worry about making mistakes in language class“. Ein Drittel wurde beim Sprechen im Kurs nervös und durcheinander, 28 Prozent fühlten sich vor den anderen Studierenden sehr befangen.
+  </p>
+
+  <p>
+    Die Autoren erklären auch, warum gerade Erwachsene darunter leiden: In der eigenen Sprache halten sie sich für ziemlich klug und kommen gut mit anderen zurecht, in der Fremdsprache können sie davon plötzlich nur einen kleinen Teil zeigen. Ihr Satz dazu: <em>„Probably no other field of study implicates self-concept and self-expression to the degree that language study does.“</em>
+  </p>
+
+  <p>
+    Ich entwickle Vocele, eine App zum Englischsprechen, und bin deshalb nicht neutral. Der Plan unten funktioniert aber auch ohne App.
+  </p>
+
+  <h2>Warum habe ich Angst, Englisch zu sprechen?</h2>
+  <p>
+    Horwitz und ihre Kollegen unterscheiden drei Ängste, die sich überlagern. Die erste ist die Angst vor dem Sprechen selbst, die viele auch auf Deutsch vor Publikum kennen. Die zweite ist Prüfungsangst: Jeder Satz fühlt sich an wie ein Test, den du bestehen musst. Die dritte ist die Angst vor dem Urteil anderer, und sie reicht über den Kurs hinaus, bis ins Vorstellungsgespräch.
+  </p>
+  <p>
+    Dein Englisch ist oft besser, als es sich in dem Moment anfühlt. Was blockiert, ist die Situation. Wenn du allein im Auto problemlos auf Englisch vor dich hin redest und im Meeting kein Wort herausbekommst, liegt es an der Situation und nicht an deinem Englisch. Wie du das in zehn Minuten testest, steht im Artikel <a href="/de/blog/englisch-verstehen-aber-nicht-sprechen">Englisch verstehen, aber nicht sprechen: Woran es liegt</a>.
+  </p>
+
+  <h2>Welche Situation macht dir am meisten Angst?</h2>
+  <p>
+    Die Angst ist selten überall gleich groß. Je genauer du weißt, wo sie zuschlägt, desto gezielter kannst du üben.
+  </p>
+  <h3>Deutsche Kollegen hören mit</h3>
+  <p>
+    Vor einem Kunden aus London zu sprechen, fällt vielen leichter als vor der deutschen Kollegin, die mit im Call sitzt. Bei ihr hast du das Gefühl, dass sie jeden Fehler und jedes deutsche <em>th</em> bemerkt. Üb dann genau diese Situation. Bitte eine Kollegin, mit dir zehn Minuten Englisch zu sprechen, ausdrücklich als Übung.
+  </p>
+  <h3>Du wirst unerwartet etwas gefragt</h3>
+  <p>
+    Ein vorbereitetes Update geht, die Rückfrage danach nicht. Hier helfen fertige Sätze, die dir Zeit verschaffen. Mehr dazu weiter unten.
+  </p>
+  <h3>Du schämst dich für deinen Akzent</h3>
+  <p>
+    Ein Akzent stört erst, wenn er das Verstehen bremst. Wenn andere oft nachfragen, lohnt es sich, an wenigen Lauten zu arbeiten. Womit du anfängst, steht im Artikel <a href="/de/blog/englische-aussprache-verbessern">Englische Aussprache verbessern: Womit Deutsche anfangen</a>.
+  </p>
+
+  <h2>Wie überwinde ich die Angst? Ein Stufenplan</h2>
+  <p>
+    Die Einteilung stammt von mir und ist keine wissenschaftlich geprüfte Therapie. Jede Stufe ist ein bisschen unangenehmer als die vorige, aber nur ein bisschen. Du gehst weiter, wenn du eine Stufe zweimal hintereinander ohne Abbruch schaffst.
+  </p>
+  <table>
+    <thead><tr><th>Stufe</th><th>Wo du sprichst</th><th>Wer zuhört</th><th>Weiter, wenn</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Allein laut: Beschreib deinen Tag, fünf Minuten</td><td>niemand</td><td>du fünf Minuten am Stück redest</td></tr>
+      <tr><td>2</td><td>Eine Minute über deinen Job aufnehmen und anhören</td><td>du selbst</td><td>du die Aufnahme bis zum Ende anhörst</td></tr>
+      <tr><td>3</td><td>Sprachnachricht an eine Freundin oder Gespräch mit einem KI-Coach</td><td>kein Mensch, der live zuhört</td><td>du nicht vorher aufschreibst, was du sagst</td></tr>
+      <tr><td>4</td><td>Lehrer oder Tandempartner, live</td><td>ein Mensch, der genau dafür da ist</td><td>du eine Rückfrage stellst, statt zu nicken</td></tr>
+      <tr><td>5</td><td>Kurze echte Situation: Hotel, Restaurant, Small Talk</td><td>Fremde, wenig steht auf dem Spiel</td><td>du nicht ins Deutsche wechselst</td></tr>
+      <tr><td>6</td><td>Situation, in der es um etwas geht: Meeting-Update, Telefonat, Vorstellungsgespräch</td><td>Leute, deren Urteil zählt</td><td>du einmal etwas Ungeplantes sagst</td></tr>
+    </tbody>
+  </table>
+  <p>
+    Bleib auf den unteren Stufen nicht zu lange. Allein zu sprechen, fühlt sich nach Fortschritt an, ist aber die Stufe, auf der die Angst gar nicht vorkommt. Wichtig ist auch, wie oft du übst: Fünf Minuten an fünf Tagen bringen dich meiner Meinung nach weiter als eine Stunde am Sonntag.
+  </p>
+
+  <h2>Was sage ich, wenn mir die Wörter fehlen?</h2>
+  <p>
+    Der Blackout kommt meist dann, wenn du merkst, dass dir ein Wort fehlt, und still wirst. Leg dir für diesen Moment Sätze zurecht und sag sie laut, bis sie ohne Nachdenken kommen:
+  </p>
+  <ul>
+    <li><em>Give me a second, I'm looking for the right word.</em></li>
+    <li><em>How do you say … in English?</em> Damit fragst du nach dem Wort, notfalls mit dem deutschen Begriff, und meist hilft dir jemand.</li>
+    <li><em>Sorry, could you say that again a bit more slowly?</em></li>
+    <li><em>Let me put it another way.</em></li>
+  </ul>
+  <p>
+    Diese Sätze zeigen deinem Gegenüber, dass du noch suchst, und darauf reagieren die meisten geduldig. Sie verschaffen dir außerdem drei, vier Sekunden, in denen dein Kopf weitersucht.
+  </p>
+
+  <h2>Wann ist es mehr als Lampenfieber?</h2>
+  <p>
+    Herzklopfen vor dem Meeting gehört dazu. Wenn du aber Jobs, Reisen oder Gespräche konsequent meidest, weil Englisch vorkommen könnte, oder die Angst auch ohne Englisch in vielen sozialen Situationen da ist, reicht ein Übungsplan womöglich nicht. Dann ist ein Gespräch mit der Hausärztin oder einer Psychotherapeutin der bessere erste Schritt. Dieser Artikel ist keine medizinische Beratung.
+  </p>
+
+  <h2>Wie Vocele dabei helfen soll</h2>
+  <p>
+    Vocele ist ein KI-Sprachcoach fürs iPhone und gehört auf Stufe 3 des Plans. Du sprichst laut mit den Coaches Luna oder Lorenzo, sie antworten laut, und das Thema gibst du selbst vor, auch das Meeting am Montag. Es gibt drei Modi: mit voller Hilfestellung, nur mit Korrekturen oder immersiv. Fehler werden direkt in deinem eigenen Satz markiert, die Korrektur steht darunter.
+  </p>
+  <p>
+    Weil die Angst vor dem Urteil anderer so viel ausmacht, habe ich bei Vocele eine weltweite Rangliste mit Fremden bewusst weggelassen. Es gibt nur Ranglisten unter Freunden. Push-Nachrichten, die ein schlechtes Gewissen machen, habe ich ebenso gestrichen wie eine Lernserie, die nach einem verpassten Tag auf null zurückgesetzt wird. Wer beim Sprechen schon Angst vor Bewertung hat, braucht beim Üben nicht noch ein Publikum aus Fremden.
+  </p>
+  <p>
+    Die App ist noch nicht im App Store. Core kostet {core}, Fluency {fluency} und Meta {meta} im Monat, jeweils mit einer dreitägigen kostenlosen Testphase. Core enthält 150 Sprechminuten im Monat. Alles Weitere steht auf der <a href="/de/pricing">Preisseite</a> und bei <a href="/de/fair-use">Nutzung und Fair Use</a>.
+  </p>
+</ArticleLayout>

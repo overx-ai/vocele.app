@@ -103,6 +103,7 @@ forgetting, and the competitors are WRD/Anki/Quizlet rather than tutors or conve
 
 ### de
 - A pillar (de): Englisch verstehen, aber nicht sprechen: Woran es liegt, /de/blog/englisch-verstehen-aber-nicht-sprechen (2026-11-04)
+  - supporting: Angst, Englisch zu sprechen: Ursachen und ein Stufenplan, /de/blog/angst-englisch-zu-sprechen (2026-12-14)
 - B pillar (de): Englische Aussprache verbessern: Womit Deutsche anfangen, /de/blog/englische-aussprache-verbessern (2026-11-04)
 
 ### fr

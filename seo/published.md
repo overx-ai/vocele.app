@@ -51,6 +51,7 @@ Maintained by `/seo write` (append) and `/seo review` (verdict column). Site liv
 | /pt/blog/como-perder-o-medo-de-falar-ingles | pt | como perder o medo de falar inglês | A | 2026-11-23 | | | | | | weekly run; judge 80 PASS (rev 1, fixes applied), no native read yet. Inbound from /pt/blog/entendo-ingles-mas-nao-consigo-falar, /pt/blog/pronuncia-do-ed-em-ingles, plus /pt home (newest) and /pt/blog index |
 | /blog/english-tutor-cost | | how much does an english tutor cost 2026 | C | 2026-11-30 | | | | | | weekly run; judge 80 PASS (fixes applied). Inbound from /blog/ai-speaking-coach-vs-human-tutor (FAQ), /blog/ielts-toefl-speaking-practice-ai, /blog/best-ai-language-tutor-app, /blog/understand-english-but-cant-speak, plus /en home (3 newest) and /blog index. Re-verify italki and Preply rates at next review |
 | /es/blog/por-que-olvido-las-palabras-en-ingles | es | por qué olvido las palabras en inglés | F (es) | 2026-12-07 | — | — | — | — | new | inbound links from /es/blog/entiendo-ingles-pero-no-puedo-hablarlo, /es/blog/apps-para-aprender-ingles-hablando, /es/blog/ingles-para-entrevista-de-trabajo, /es/blog/como-hablar-ingles-con-confianza (cluster F es had no page yet, so nearest es siblings) |
+| /de/blog/angst-englisch-zu-sprechen | de | angst englisch zu sprechen | A | 2026-12-14 | — | — | — | — | new | inbound links from /de/blog/englisch-verstehen-aber-nicht-sprechen and /de/blog/englische-aussprache-verbessern (the only other de pages, so 2 instead of 3-5); judge passed, no native read yet |
 
 ## Open issues found in review (2026-10-09)
 
