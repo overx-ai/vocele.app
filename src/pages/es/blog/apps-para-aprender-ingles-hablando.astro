@@ -4,11 +4,11 @@ import ArticleLayout from '../../../layouts/ArticleLayout.astro';
 const faq = [
   {
     q: '¿Cuál es la mejor app para aprender inglés hablando?',
-    a: 'Depende de lo que te frena. Si es el acento, ELSA Speak es la más especializada. Si es armar frases con calma, Praktika te explica en español. Si es hablar en juntas de trabajo, Fluently. Si quieres conversar, ver el error dentro de tu frase y guardar las palabras, Vocele (solo iPhone).',
+    a: 'Depende de lo que te frena. Si es el acento, ELSA Speak es la más especializada. Si es armar frases con calma, Praktika te explica en español. Si es hablar en juntas de trabajo, Fluently. Si quieres conversar, ver el error dentro de tu frase y guardar las palabras, Vocele (solo iPhone, todavía no disponible).',
   },
   {
     q: '¿Hay apps gratis para practicar conversación en inglés?',
-    a: 'Speak, Praktika, ELSA Speak y Fluently se descargan gratis y cobran dentro de la app; Vocele todavía no está disponible. La conversación larga con IA casi siempre es de pago, porque cada minuto de voz le cuesta a la app. Las apps de intercambio con personas son gratis, pero dependes de que alguien esté disponible y con paciencia.',
+    a: 'Sí, con límites. TalkPal deja practicar 10 minutos al día sin pagar y Loora regala una lección completa. ELSA Speak y Praktika tienen versión gratis con límites. En Speak solo hay prueba de 7 días, y en Fluently la conversación es de pago. Vocele todavía no está disponible.',
   },
   {
     q: '¿Se puede llegar a hablar inglés con fluidez solo con una app?',
@@ -16,7 +16,7 @@ const faq = [
   },
   {
     q: '¿Qué app corrige la pronunciación en inglés?',
-    a: 'ELSA Speak, Speak, Praktika y Vocele dan retroalimentación de pronunciación. ELSA y Vocele califican palabra por palabra y bajan hasta el sonido. En Vocele la calificación se guarda semana a semana, así ves si tu puntaje mejora con las semanas o se queda igual.',
+    a: 'ELSA Speak, Speak, Praktika, Fluently y Vocele dan retroalimentación de pronunciación. ELSA y Vocele califican palabra por palabra y bajan hasta el sonido. En Vocele tu puntaje general se guarda día a día, así ves si mejora o se queda igual.',
   },
   {
     q: '¿Cuánto cuesta Vocele?',
@@ -27,9 +27,9 @@ const faq = [
 <ArticleLayout slug="blog/apps-para-aprender-ingles-hablando" faq={faq}>
   <p>
     <strong>Respuesta corta:</strong> para aprender inglés hablando sirven las apps que
-    te hacen decir frases completas en voz alta y te corrigen lo que dijiste. Las cinco
-    que vale la pena comparar son Speak, Praktika, ELSA Speak, Fluently y Vocele. ELSA
-    gana en acento, Praktika explica en español, Fluently apunta al trabajo y Vocele,
+    te hacen decir frases completas en voz alta y te corrigen lo que dijiste. Si buscas
+    algo gratis, TalkPal te da 10 minutos al día. ELSA
+    es la más fuerte en acento, Praktika explica en español, Fluently apunta al trabajo y Vocele,
     que todavía no llega al App Store, marca el error dentro de tu propia frase.
   </p>
 
@@ -49,11 +49,42 @@ const faq = [
     lo mismo: usa la prueba gratis con una conversación de verdad antes de pagar.
   </p>
 
+  <h2>¿Qué apps para hablar inglés son gratis de verdad?</h2>
+  <p>
+    Casi todas dicen "gratis" en la tienda, y casi ninguna lo es para conversar todos los
+    días. Descargar no cuesta; hablar con la IA, sí. Esto es lo que puedes hacer sin pagar
+    y lo que cuesta después, en dólares y en el App Store de Estados Unidos. Lo revisé el
+    22 de diciembre de 2026.
+  </p>
+  <table>
+    <thead><tr><th>App</th><th>Qué puedes hacer gratis</th><th>Plan mensual</th><th>Plan anual</th></tr></thead>
+    <tbody>
+      <tr><td><a href="https://apps.apple.com/us/app/talkpal-ai-language-learning/id6468219825">TalkPal</a></td><td><a href="https://talkpal.ai/pricing/">10 minutos al día</a> con funciones limitadas; prueba de 14 días</td><td>$19.99</td><td>$119.99</td></tr>
+      <tr><td><a href="https://apps.apple.com/us/app/speak-english-with-loora-ai/id1552708303">Loora</a></td><td><a href="https://www.loora.com/support/getting-started/free-version-of-loora">Una lección completa</a>, sin dar datos de pago</td><td>$14.99 a $19.99</td><td>$59.99 a $119.99</td></tr>
+      <tr><td><a href="https://apps.apple.com/us/app/elsa-speak-english-learning/id1083804886">ELSA Speak</a></td><td>Versión limitada; prueba de 7 días</td><td>$19.99</td><td>$71 a $129.99</td></tr>
+      <tr><td><a href="https://apps.apple.com/us/app/fluently-ai-language-learning/id6683289805">Fluently</a></td><td><a href="https://getfluently.app/">Examen de nivel y algunos juegos</a>, sin conversación</td><td>$24.99</td><td>$89.99 o $179.99</td></tr>
+      <tr><td><a href="https://apps.apple.com/us/app/speak-language-learning/id1286609883">Speak</a></td><td><a href="https://www.speak.com/">Prueba de 7 días</a>; después hay que pagar</td><td>$17.99 a $39.99</td><td>$83.99 a $164.99</td></tr>
+      <tr><td><a href="https://apps.apple.com/us/app/praktika-ai-language-tutor/id1624701477">Praktika</a></td><td>Versión gratis con límites; <a href="https://intercom.help/praktika-ai/en/articles/11684862">la práctica sin límite se paga</a></td><td>$9.99</td><td>$59.99 a $139.99</td></tr>
+    </tbody>
+  </table>
+  <p>
+    Si no quieres gastar nada, empieza por los 10 minutos diarios de TalkPal. Un rato
+    cada día sirve más que una hora el domingo. Cuando se te queden cortos, ya
+    sabrás qué te falta, y eso te dice qué app pagar. TalkPal y Loora no están en la
+    comparación de abajo; si lees en inglés, revisé sus planes, pruebas y reembolsos en
+    <a href="/vs/talkpal">TalkPal</a> y <a href="/vs/loora">Loora</a>.
+  </p>
+  <p>
+    La tienda muestra varios precios para el mismo plan porque hay promociones y precios
+    por país. En México o en España verás otros números. Antes de aceptar una prueba gratis,
+    busca en la pantalla de pago cuánto te cobran cuando termina y qué día.
+  </p>
+
   <h2>Qué revisar antes de descargar cualquiera</h2>
   <ul>
     <li><strong>¿Hablas o tocas botones?</strong> Si la mayor parte del tiempo eliges respuestas o completas palabras, es una app de vocabulario con micrófono.</li>
     <li><strong>¿Cómo te corrige?</strong> Una corrección que te reescribe la frase en otra pantalla se olvida rápido. Una que señala la palabra exacta que fallaste se queda.</li>
-    <li><strong>¿Califica la pronunciación y guarda el historial?</strong> Un puntaje de hoy no dice mucho. Ver el mismo sonido durante semanas sí.</li>
+    <li><strong>¿Califica la pronunciación y guarda el historial?</strong> Un puntaje de hoy no dice mucho. Ver si tu puntaje sube durante semanas sí.</li>
     <li><strong>¿Qué pasa con las palabras nuevas?</strong> Si una palabra que aprendiste en la plática nunca vuelve, en un mes ya no está (explico <a href="/es/blog/por-que-olvido-las-palabras-en-ingles">por qué se olvidan las palabras en inglés</a>).</li>
     <li><strong>¿En qué idioma te explica?</strong> Al principio, una regla explicada en español te ahorra frustración.</li>
     <li><strong>¿Funciona en tu teléfono?</strong> Parece obvio, pero no todas están en Android.</li>
@@ -66,16 +97,15 @@ const faq = [
       <tr><td><strong>Speak</strong></td><td>Escenarios de la vida diaria</td><td>Inglés, español, francés, italiano, japonés, coreano (y chino en su ficha)</td><td>Pronunciación, entonación y fluidez</td><td>Su ficha no lo dice</td></tr>
       <tr><td><strong>Praktika</strong></td><td>Tutores con personalidad y acento</td><td>Más de una docena</td><td>Retroalimentación después de cada conversación</td><td>Sí</td></tr>
       <tr><td><strong>ELSA Speak</strong></td><td>Acento, sonido por sonido</td><td>Solo inglés</td><td>Por sonido, con acentos americano, británico y australiano</td><td>Sí, con su tutor bilingüe</td></tr>
-      <tr><td><strong>Fluently</strong></td><td>Inglés para el trabajo</td><td>Inglés, francés, japonés, portugués, español</td><td>Incluida en su retroalimentación</td><td>Su ficha no lo dice</td></tr>
-      <tr><td><strong>Vocele</strong></td><td>Corrección dentro de tu frase y palabras que regresan</td><td>9: español, inglés, francés, alemán, italiano, portugués, japonés, ruso, polaco</td><td>Por palabra y por sonido, con historial semanal</td><td>Sí</td></tr>
+      <tr><td><strong>Fluently</strong></td><td>Inglés para el trabajo</td><td>22, según <a href="https://getfluently.app/about">su sitio</a></td><td>Incluida en su retroalimentación</td><td>Su ficha no lo dice</td></tr>
+      <tr><td><strong>Vocele</strong></td><td>Corrección dentro de tu frase y palabras que regresan</td><td>9: español, inglés, francés, alemán, italiano, portugués, japonés, ruso, polaco</td><td>Por palabra y por sonido; historial diario del puntaje general</td><td>Sí</td></tr>
     </tbody>
   </table>
-  <p>Los precios cambian por país y por promoción, así que no los copio aquí: revisa la ficha del App Store o de Google Play el día que vayas a pagar.</p>
 
   <h2>Speak: la más pulida para escenarios cotidianos</h2>
   <p>
     Speak está pensada para repetir situaciones de todos los días hasta que salgan solas.
-    En el App Store de Estados Unidos tiene 4.8 estrellas con unas 65 mil calificaciones. Su ficha describe sesiones que simulan situaciones reales y una IA que evalúa
+    En el App Store de Estados Unidos tiene 4.8 estrellas con unas 70 mil calificaciones. Su ficha describe sesiones que simulan situaciones reales y una IA que evalúa
     tu pronunciación, tu entonación y tu fluidez. Tiene dos niveles de pago, Premium y
     Premium Plus. Es buena si te gustan las lecciones guiadas.
   </p>
@@ -86,21 +116,21 @@ const faq = [
 
   <h2>Praktika: la más amable para empezar</h2>
   <p>
-    Con Praktika hablas con tutores que tienen nombre propio; la app suma unas 167 mil
+    Con Praktika hablas con tutores que tienen nombre propio; la app suma unas 174 mil
     calificaciones (4.7 estrellas). Cada tutor tiene su
     personalidad y su acento, y entre los acentos aparece el latinoamericano. Lo que más
     le ayuda a un principiante es que el tutor te explica en el idioma que ya hablas, y
     al final de cada conversación te dice qué mejorar en pronunciación y fluidez.
   </p>
   <p>
-    <strong>Lo que le falta:</strong> medir tu acento con detalle y volver a mostrarte las
-    palabras que aprendiste. Si lees en inglés, lo comparé a fondo en
+    <strong>Lo que no encontré en su ficha:</strong> una calificación de tu acento sonido
+    por sonido. Si lees en inglés, lo comparé a fondo en
     <a href="/vs/praktika">Vocele vs Praktika</a>.
   </p>
 
   <h2>ELSA Speak: si tu problema es el acento</h2>
   <p>
-    ELSA es la especialista. Lleva 4.8 estrellas con unas 114 mil calificaciones, enseña
+    ELSA es la especialista. Lleva 4.7 estrellas con unas 116 mil calificaciones, enseña
     solo inglés y trabaja la pronunciación sonido por sonido, con acentos americano,
     británico y australiano. Hoy también trae diálogos abiertos, un analizador de habla
     libre y preparación para IELTS y TOEFL con el plan Premium. Si alguien te pide repetir
@@ -117,7 +147,7 @@ const faq = [
 
   <h2>Fluently: para quien ya habla y quiere sonar mejor en el trabajo</h2>
   <p>
-    Fluently es la más joven de la lista, con unas 6 mil calificaciones y 4.8 estrellas. Su ficha promete
+    Fluently tiene unas 7 mil calificaciones y 4.8 estrellas. Su ficha promete
     conversaciones con un tutor de IA, correcciones al instante y apoyo de vocabulario y
     gramática, y vende aparte un curso de inglés para el trabajo. Su sitio habla de
     presentaciones, juntas y negociaciones, así que está pensada para alguien que ya se
@@ -147,8 +177,8 @@ const faq = [
   <p>
     Las palabras que guardas del chat dejando presionado el mensaje y las correcciones que eliges guardar regresan con repaso
     espaciado, en tarjetas, audio, escritura y frases para completar, y después vuelven a
-    salir en la conversación. La pronunciación se califica por palabra y por sonido, y el
-    historial se guarda semana a semana. La gramática se explica en español.
+    salir en la conversación. La pronunciación se califica por palabra y por sonido, y ves
+    día a día cómo cambia tu puntaje general. La gramática se explica en español.
   </p>
   <p>
     <strong>No es para ti si</strong> tienes Android, si quieres avatares con cara o si
@@ -158,6 +188,7 @@ const faq = [
 
   <h2>Cuál elegir según lo que te pasa</h2>
   <ul>
+    <li><strong>No quieres pagar:</strong> TalkPal, con su límite de 10 minutos al día.</li>
     <li><strong>Te piden que repitas lo que dijiste:</strong> ELSA Speak, o Vocele si además quieres conversar.</li>
     <li><strong>Estás empezando y te da miedo equivocarte:</strong> Praktika, por las explicaciones en español, o Vocele en el modo de apoyo completo.</li>
     <li><strong>Ya hablas, pero en el trabajo te quedas corto:</strong> Fluently.</li>

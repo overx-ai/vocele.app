@@ -59,6 +59,19 @@ internal_links:
 schema: "ArticleLayout emits BlogPosting (headline, author Person Yauheni Malashchytski, datePublished, dateModified, inLanguage es-MX), BreadcrumbList and FAQPage from the faq array; self-canonical, no hreflang"
 hero_prompt: "n/a: blog articles use the site og-image"
 status: passed judge 2026-10-24 (81 PASS, fixes applied)
+refresh_2026-12-22:
+  judge: "75 FAIL -> 82 PASS (revision 1), fixes applied"
+  trigger: "app para hablar inglés gratis (autocomplete MX/US: gratis, gratis con ia); GSC 28d: 107 impr, 0 clicks, pos 15.0"
+  changes: "New H2 on what is free, price table per app; ratings re-read; per-sound wording fixed; new title and meta"
+  sources:
+    - {url: 'https://talkpal.ai/pricing/', supports: '10 minute daily limit, limited features; App Store $19.99 / $119.99'}
+    - {url: 'https://www.loora.com/support/getting-started/free-version-of-loora', supports: 'one free lesson, no payment details; App Store monthly $14.99 to $19.99, yearly $59.99 to $119.99'}
+    - {url: 'https://apps.apple.com/us/app/elsa-speak-english-learning/id1083804886', supports: '4.7 (4.748), 116K; monthly $19.99; yearly $71.00 to $129.99; start for free with a 7-day trial; reviewer: the free version is limited'}
+    - {url: 'https://apps.apple.com/us/app/speak-language-learning/id1286609883', supports: '4.8, 70K; monthly $17.99 to $39.99; yearly $83.99 to $164.99'}
+    - {url: 'https://www.speak.com/', supports: '7-day free trial, after which a paid subscription is required'}
+    - {url: 'https://apps.apple.com/us/app/praktika-ai-language-tutor/id1624701477', supports: '4.7, 174K; 1 month $9.99; yearly $59.99 to $139.99'}
+    - {url: 'https://intercom.help/praktika-ai/en/articles/11684862', supports: 'paid plan includes practice without limits'}
+    - {url: 'https://apps.apple.com/us/app/fluently-ai-language-learning/id6683289805', supports: '4.8, 7.3K; monthly $24.99; yearly $89.99 or $179.99'}
 ---
 
 ---

@@ -76,11 +76,12 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'blog/entiendo-ingles-pero-no-puedo-hablarlo',
     locale: 'es',
-    title: 'Entiendo inglés pero no puedo hablarlo: por qué y qué hacer',
+    title: 'Entiendo inglés pero no puedo hablarlo: 4 causas y qué hacer',
     cardTitle: '¿Entiendes inglés pero no lo hablas?',
     description:
-      '¿Entiendes inglés pero no puedes hablarlo? Qué pasa en esos tres segundos, las trampas de traducir del español y qué cierra la brecha.',
+      '¿Entiendes inglés pero no puedes hablarlo? Cuatro causas, cómo saber cuál es la tuya y qué hacer esta semana para que te salga la voz.',
     datePublished: '2026-10-09',
+    dateModified: '2026-12-22',
     category: { label: 'Confianza', gradient: 'talk' },
   },
   {
@@ -118,11 +119,12 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'blog/apps-para-aprender-ingles-hablando',
     locale: 'es',
-    title: 'Apps para aprender inglés hablando: cuál te conviene',
+    title: 'Apps para hablar inglés: cuáles son gratis y cuál te conviene',
     cardTitle: 'Apps para aprender inglés hablando',
     description:
-      'Speak, Praktika, ELSA Speak, Fluently y Vocele comparadas: cuál te hace hablar, cómo te corrige cada una y cuál elegir según lo que te frena.',
+      'Qué puedes hacer gratis en TalkPal, Loora, ELSA, Speak, Praktika y Fluently, cuánto cuestan después y cuál elegir según lo que te frena al hablar.',
     datePublished: '2026-10-24',
+    dateModified: '2026-12-22',
     category: { label: 'Comparativa', gradient: 'learn' },
   },
   {

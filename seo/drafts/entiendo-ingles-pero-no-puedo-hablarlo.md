@@ -42,6 +42,10 @@ inbound_links_added:
 hreflang: "Not added. CLAUDE.md, docs/001 and src/blog-posts.ts make blog articles original per locale, self-canonical, with no hreflang twin; blog/007 §5 lists P-101↔P-201 as theme counterparts, 'NOT translations'. A cross-language link in each direction stands in for it."
 hero_prompt: "Bold poster illustration: a woman in her thirties at a work meeting table, mouth closed, a speech bubble above her filled with half-crossed-out English words, pink and ink palette, hard offset shadow, no text"
 status: "judge 90/100 PASS; judge fixes applied 2026-10-09 (calque fix column, fewer 'Lo que' openers, H3s, keyword in meta, FAQ wording); awaiting deploy"
+refresh_2026-12-22:
+  judge: "85 PASS, fixes applied"
+  trigger: "porque entiendo inglés pero no puedo hablar (autocomplete); GSC 28d: 141 impr, 0 clicks, pos 21.0"
+  changes: "New H2 with a four-cause table and a self-test; new title and meta. No external claims"
 ---
 
 <p>
