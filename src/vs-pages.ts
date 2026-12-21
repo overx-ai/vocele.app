@@ -23,7 +23,7 @@ export const VS_PAGES: VsPage[] = [
     datePublished: '2026-09-02',
     dateModified: '2026-11-02',
     faq: [
-      { q: "Is Praktika good?", a: "For a beginner who wants a guided course and a tutor with a face, yes. Reviewers praise natural conversations and patient tutors. They flag trial billing, rigid learning paths, corrections that are easy to miss and no spaced repetition. If you want to measure your accent or keep the words you learn, look elsewhere." },
+      { q: "Is Praktika good?", a: "For a beginner who wants a guided course and a tutor with a face, yes. Reviewers praise natural conversations and patient tutors. They flag trial billing, rigid learning paths and corrections that are easy to miss. If you want to measure your accent over time, look elsewhere." },
       { q: "Is Praktika legit?", a: "Yes. It's an established app on the App Store, Google Play and the web, rated 4.7 from about 167,000 App Store ratings and 3.8 from 1,701 Trustpilot reviews. The most common Trustpilot complaint is a plan renewing after the trial, so check what the trial converts into before you start it." },
       { q: "How much does Praktika cost in 2026?", a: "Praktika's site says about $8 a month, which matches an annual plan. The US App Store lists Premium from $6.99 to $139.99, including a $9.99 one-month plan, $49.99 for three months and annual plans at $49.99, $119.99 and $139.99. Prices vary by country." },
       { q: "Is Praktika better than Vocele?", a: "Praktika has more languages, animated tutors, Android and web apps and a lower price. Vocele has spaced-repetition vocabulary, per-word accent scores with history and corrections inside your own sentence." },
