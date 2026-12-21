@@ -44,11 +44,12 @@ Same five-cluster shape per locale (all ten locales; ru pl pt de fr it ja ar are
 - Pillar (en): Best AI Language Tutor App in 2026: 7 Compared by Problem, /blog/best-ai-language-tutor-app (P-105, 2026-11-02)
 - Supporting:
   - Vocele vs Praktika — /vs/praktika — praktika alternative / praktika review
-  - Vocele vs Fluently — /vs/fluently — fluently ai alternative / review
-  - Vocele vs TalkPal — /vs/talkpal — talkpal alternative / review
+  - Vocele vs Fluently — /vs/fluently — fluently price / review
+  - Vocele vs TalkPal — /vs/talkpal — talkpal price / alternative
   - Vocele vs ELSA Speak: /vs/elsa, elsa speak alternative (V-002)
   - Vocele vs Speak: /vs/speak, speak app alternative (V-003)
-  - Vocele vs BoldVoice: /vs/boldvoice, boldvoice alternative (V-001)
+  - Vocele vs BoldVoice: /vs/boldvoice, boldvoice price (V-001, retargeted 2026-12-22)
+  - Vocele vs Loora: /vs/loora, loora price (V-008, 2026-12-22)
   - Vocele vs Anki (for language learners) — planned (V-006) — the vocabulary axis
   - apps para aprender inglés hablando: /es/blog/apps-para-aprender-ingles-hablando (P-206, es buying guide; the one ES page in E)
 - Guardrail: never against Duolingo. Three axes, three different angles:
@@ -57,7 +58,7 @@ Same five-cluster shape per locale (all ten locales; ru pl pt de fr it ja ar are
   - vocabulary/SRS apps (WRD/Anki/Quizlet/Memrise) — the words come from your own conversation and
     get spoken back, not obtained as a deck. Never argue scheduler quality. See product.md
     § Positioning against vocabulary / spaced-repetition apps.
-- Notes from review: —
+- Notes from review: 2026-12-22: /vs/fluently is the site's biggest earner (1,032 impr, 12 clicks in 28 days) and lives on price queries (422 of 537 visible query impressions in 90 days). Test: BoldVoice, Loora and TalkPal got price-led pages. Review 2027-01-19; do Praktika and ELSA only if one of the three passes 100 impressions in 28 days.
 
 ## Cluster F — Vocabulary that survives (added 2026-09-12)
 The retention audience: people already using a flashcard app, or people who "learn" words and lose
