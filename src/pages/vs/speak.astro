@@ -1,26 +1,7 @@
 ---
 import VsLayout from '../../layouts/VsLayout.astro';
-import { AUTHOR, ORG } from '../../site';
-import { vsBySlug } from '../../vs-pages';
-
-const page = vsBySlug('speak');
-const article = {
-  '@context': 'https://schema.org',
-  '@type': 'Article',
-  headline: page.title,
-  description: page.description,
-  datePublished: page.datePublished,
-  dateModified: page.dateModified ?? page.datePublished,
-  inLanguage: 'en',
-  mainEntityOfPage: 'https://vocele.app/vs/speak',
-  author: AUTHOR,
-  publisher: ORG,
-  image: 'https://vocele.app/og-image.jpg',
-};
 ---
 <VsLayout slug="speak">
-  <script type="application/ld+json" is:inline set:html={JSON.stringify(article)} />
-
   <p>Speak is the more polished guided course: structured lessons that suit beginners, smooth voices, apps on iPhone and Android, and Korean and Chinese, which Vocele doesn't teach. Vocele is the alternative once the course stops stretching you: open conversation in three support modes, corrections drawn inside your own sentence, words that come back on a schedule, and German, Portuguese, Russian and Polish, which Speak doesn't list.</p>
 
   <p>If you're a beginner who wants someone to decide today's lesson, Speak is a good pick. People search for a Speak alternative for three reasons that come up again and again in reviews: they've hit the ceiling at intermediate level, the feedback feels thin, or the language they want isn't on Speak's list. I've also compared Vocele with <a href="/vs/praktika">Praktika</a>, <a href="/vs/talkpal">TalkPal</a>, <a href="/vs/fluently">Fluently</a> and <a href="/vs/elsa">ELSA Speak</a>, and all seven side by side in <a href="/blog/best-ai-language-tutor-app">the best AI language tutor apps of 2026</a>.</p>
@@ -96,7 +77,7 @@ const article = {
 
   <p>Pick <strong>Vocele</strong> if Speak's course has started repeating itself, you want feedback that shows where your sentence broke, you want the words from today's conversation back next week, or you're learning German, Portuguese, Russian or Polish.</p>
 
-  <p>If pronunciation is your main goal, the <a href="/vs/elsa">ELSA Speak comparison</a> and <a href="/vs/boldvoice">the BoldVoice comparison</a> fit better than this one. If the real choice is between an app and a private tutor, I price Vocele against tutoring at $200 to $320 a month, and <a href="/blog/ai-speaking-coach-vs-human-tutor">the AI coach vs human tutor comparison</a> covers where apps lose.</p>
+  <p>If pronunciation is your main goal, the <a href="/vs/elsa">ELSA Speak comparison</a> and <a href="/vs/boldvoice">the BoldVoice comparison</a> fit better than this one. If the real choice is between an app and a private tutor, I price Vocele against tutoring at $200 to $320 a month, and <a href="/blog/ai-speaking-coach-vs-human-tutor">the AI coach vs human tutor comparison</a> covers where apps lose. If you only need English and want to compare prices, I've listed <a href="/vs/loora">what Loora costs and what its free lesson covers</a>.</p>
 
   <p>Vocele isn't on the App Store yet. If open conversation, corrections in your own sentence and words that come back are what you came for, <a href="/pricing">see the plans and the 3-day trial</a>. I'll update this page when the listing goes live.</p>
 </VsLayout>

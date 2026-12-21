@@ -107,6 +107,21 @@ export const VS_PAGES: VsPage[] = [
       { q: "Is Vocele on Android?", a: "No. Vocele is iPhone only (iOS 17 or later) and not on the App Store yet. BoldVoice runs on iPhone, iPad and Android." },
     ],
   },
+  {
+    slug: 'loora',
+    competitor: 'Loora',
+    title: "Loora Price 2026: Plans, Free Lesson and Refunds",
+    description: "Loora costs $14.99 to $19.99 a month or $59.99 to $119.99 a year in the US. What the free lesson includes, how to get a trial, and how refunds work.",
+    datePublished: '2026-12-22',
+    faq: [
+      { q: "How much does Loora cost per month?", a: "On the US App Store, $14.99 to $19.99 if you pay monthly, or $5 to $10 a month on a yearly plan. Loora's help center quotes about $10 a month and says the exact price depends on plan length, country and current offers." },
+      { q: "Is there a free version of Loora?", a: "You get one full lesson free, with no payment details needed. After that it's a subscription. Loora says you can ask its support team for a free trial if you want longer to decide." },
+      { q: "Does Loora limit how much you can talk?", a: "Not on a paid plan. Loora removed its old one-lesson-a-day limit, and an open-ended talk mode unlocks after your first lesson each day." },
+      { q: "How do I cancel Loora?", a: "Cancel where you bought it: in your Apple subscriptions, in Google Play, or through your receipt if you paid on Loora's website. You keep access until the period ends. Deleting the app doesn't cancel the subscription." },
+      { q: "Does Loora teach languages other than English?", a: "No. Loora teaches only English, in American or British. Vocele teaches Spanish, English, French, German, Italian, Portuguese, Japanese, Russian and Polish." },
+      { q: "Is Vocele on Android?", a: "No. Vocele is iPhone only (iOS 17 or later) and not on the App Store yet. Loora runs on iPhone, iPad and Android." },
+    ],
+  },
 ];
 
 export const vsBySlug = (slug: string): VsPage => {
