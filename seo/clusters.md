@@ -111,7 +111,7 @@ forgetting, and the competitors are WRD/Anki/Quizlet rather than tutors or conve
 - Cluster B (fr) pillar: Perdre son accent français en anglais : par où commencer, /fr/blog/perdre-son-accent-francais-en-anglais
 
 ### it
-- A (it): pillar /it/blog/capisco-inglese-ma-non-riesco-a-parlare (diagnosis with Italian data, four blocks); supporting planned: paura di parlare in inglese, parlare senza pensare in italiano, inglese scolastico.
+- A (it): pillar /it/blog/capisco-inglese-ma-non-riesco-a-parlare (diagnosis with Italian data, four blocks); supporting: /it/blog/paura-di-parlare-inglese (2026-12-21, six-step ladder); planned: parlare senza pensare in italiano, inglese scolastico.
 - B (it): pillar /it/blog/errori-pronuncia-inglese-italiani (errors ranked with measured rates); supporting planned: schwa, -ed finale, h aspirata.
 - C (it): planned: quanto costa un insegnante di inglese, colloquio di lavoro in inglese, esame cambridge b2 speaking.
 

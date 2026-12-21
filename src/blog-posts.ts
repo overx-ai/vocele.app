@@ -336,6 +336,16 @@ export const BLOG_POSTS: BlogPost[] = [
     category: { label: "Pronuncia", gradient: 'accent' },
   },
   {
+    slug: "blog/paura-di-parlare-inglese",
+    locale: 'it',
+    title: "Paura di parlare inglese: come superarla, passo dopo passo",
+    cardTitle: "Hai paura di parlare inglese?",
+    description:
+      "Come superare la paura di parlare in inglese: da dove viene, perché davanti agli italiani è peggio e una scala in sei gradini con frasi per il blocco.",
+    datePublished: '2026-12-21',
+    category: { label: "Parlare", gradient: 'talk' },
+  },
+  {
     slug: "blog/eigo-kikitoreru-kedo-hanasenai",
     locale: 'ja',
     title: "英語が聞き取れるけど話せない理由と練習法",

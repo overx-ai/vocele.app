@@ -57,3 +57,4 @@ Maintained by `/seo write` (append) and `/seo review` (verdict column). Site liv
 
 - Fixed 2026-10-09 in `/es/blog/clases-de-ingles-o-app-con-ia`: the FAQ described Fluency/Meta-only features. `/es/pricing` and `/es/faq` still list accent training under Fluency and "hasta cinco idiomas" under Meta, which contradicts product.md's "every gate sits at core". The owner has to reconcile product.md with the pricing pages.
 - `/vs/talkpal` FAQ quotes a free-tier number ("a one-time 5 minutes of conversation"); product.md says never quote free-tier numbers.
+| /it/blog/paura-di-parlare-inglese | it | come superare la paura di parlare in inglese | A | 2026-12-21 | — | — | — | — | new | weekly run; judge 81 PASS (fixes applied), no native read yet. Inbound links from /it/blog/capisco-inglese-ma-non-riesco-a-parlare and /it/blog/errori-pronuncia-inglese-italiani (the only other it pages, so 2 instead of 3-5) |

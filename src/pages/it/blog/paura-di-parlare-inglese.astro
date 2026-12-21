@@ -1,0 +1,175 @@
+---
+import ArticleLayout from '../../../layouts/ArticleLayout.astro';
+import { PRICES } from '../../../data/prices';
+
+const { core, fluency, meta } = PRICES.it.display;
+
+const faq = [
+  {
+    q: "È normale avere paura di parlare in inglese?",
+    a: "Sì, e ci sono dati che lo mostrano. In uno studio del 1986 su 75 universitari al primo corso di spagnolo, il 49% diceva di andare nel panico quando doveva parlare senza preparazione. Non riguarda solo chi sa poco: spesso blocca proprio chi sa abbastanza per accorgersi di ogni errore.",
+  },
+  {
+    q: "Perché mi vergogno di più a parlare inglese davanti ad altri italiani?",
+    a: "Perché pensi che un italiano senta ogni errore e riconosca subito il tuo accento. Chi è madrelingua inglese di solito bada a cosa dici. Alla prossima call ascolta i colleghi: sentirai errori che non disturbano nessuno, e capirai che il giudice più severo, lì dentro, sei tu.",
+  },
+  {
+    q: "Quanto ci vuole per perdere la paura di parlare inglese?",
+    a: "Non c'è una data, e a molti un po' di tensione resta sempre. L'obiettivo realistico è che non ti impedisca di parlare. Puoi misurarlo con la scala di questo articolo: su quale gradino riesci oggi a parlare senza interromperti, e su quale ci riuscivi un mese fa?",
+  },
+  {
+    q: "Parlare con un'app di IA aiuta a superare la paura?",
+    a: "Può essere un gradino. Parli a voce alta, ricevi una risposta e le correzioni, e nessuno ti ascolta. Non sostituisce il momento in cui un collega aspetta la tua risposta, per questo nel piano sta a metà scala e non in cima.",
+  },
+  {
+    q: "Cosa faccio se in riunione mi si svuota la testa?",
+    a: "Prendi tempo con una frase pronta, come \"Give me a second, I'm thinking about how to put it\". Poi di' la versione più semplice di quello che vuoi dire, anche in tre parole. Una risposta corta e chiara vale più di una frase perfetta che non arriva mai.",
+  },
+];
+---
+<ArticleLayout slug="blog/paura-di-parlare-inglese" faq={faq}>
+  <p>
+    <strong>In breve:</strong> la paura di parlare in inglese di solito è paura del
+    giudizio degli altri, più che mancanza di inglese. Si riduce parlando spesso dove
+    sbagliare costa poco e salendo un gradino alla volta verso le situazioni che temi.
+    Comincia oggi con cinque minuti a voce alta da solo e tieni pronte due frasi per
+    quando ti si blocca la testa.
+  </p>
+
+  <p>
+    Se capisci l'inglese ma non riesci a parlarlo, i motivi possono essere diversi, e li ho divisi nella <a href="/it/blog/capisco-inglese-ma-non-riesco-a-parlare">guida
+    su chi capisce l'inglese ma non lo parla</a>. Questa pagina si occupa di uno solo:
+    da solo vai liscio, davanti a qualcuno ti blocchi. Qui servono altri esercizi.
+  </p>
+
+  <h2>Perché hai paura di parlare in inglese?</h2>
+  <p>
+    Nel 1986 Elaine Horwitz e due colleghi hanno pubblicato sul Modern Language Journal
+    <a href="https://www.ling.ohio-state.edu/research/groups/lacqueys/readings/horowitz.pdf" rel="noopener">lo studio che ha cominciato a trattare l'ansia da lingua straniera come un problema a sé</a>. Hanno somministrato un questionario a 75 universitari di quattro corsi di spagnolo
+    per principianti in Texas. Il 49% era d'accordo con la frase "vado nel panico quando
+    devo parlare senza preparazione". Il 65% non si riconosceva in "non mi preoccupo di
+    fare errori".
+  </p>
+  <p>
+    Gli autori individuano tre fonti: la paura di comunicare, l'ansia da esame e la
+    paura di essere valutati male. La terza è quella che conosci meglio, con il suo
+    nome italiano: la figuraccia. Gli studenti più ansiosi, scrivono, vivono ogni
+    correzione come un fallimento.
+  </p>
+  <p>
+    C'è un dettaglio che consola. Quei ragazzi erano principianti, eppure provavano
+    la stessa cosa che provi tu da adulto con anni di inglese alle spalle. Anni di inglese in più non l'hanno fatta sparire: la paura dice poco su quanto inglese sai e molto su quanto ti senti esposto mentre parli.
+  </p>
+
+  <h2>Perché davanti a un collega italiano è peggio?</h2>
+  <p>
+    Molti si bloccano meno con un cliente di Londra che con il collega della scrivania
+    accanto. Del cliente inglese pensi che badi solo a quello che dici. Del collega italiano
+    pensi che senta tutto: la vocale in fondo alla parola, il <em>th</em> che diventa
+    <em>t</em>, il tempo verbale sbagliato. E che poi magari lo racconti in pausa caffè.
+  </p>
+  <p>
+    Il collega, nel frattempo, pensa al suo turno. Ascoltalo alla prossima call: anche
+    lui sbaglia, e nessuno se ne accorge. Se la pronuncia è proprio la cosa che ti fa
+    vergognare, scegli i due o tre suoni che pesano davvero e lascia perdere il resto.
+    Li ho messi in ordine negli <a href="/it/blog/errori-pronuncia-inglese-italiani">errori
+    di pronuncia inglese degli italiani</a>.
+  </p>
+
+  <h2>Come si supera la paura di parlare in inglese, un gradino alla volta?</h2>
+  <p>
+    La paura cala quando fai la cosa che temi e non succede niente di grave. Farla
+    tutta insieme, però, di solito peggiora le cose: se la prima prova è una riunione
+    con il capo, la paura ha ragione. Per questo si sale un gradino alla volta, e si passa al successivo solo quando quello di prima ti annoia più di quanto ti spaventi.
+  </p>
+  <table>
+    <thead>
+      <tr><th>Gradino</th><th>Cosa fai</th><th>Quanto</th><th>Sali quando</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>Racconti a voce alta la tua giornata, da solo</td><td>5 minuti al giorno</td><td>parli 5 minuti senza fermarti</td></tr>
+      <tr><td>2</td><td>Ti registri e riascolti</td><td>2 minuti, 3 volte a settimana</td><td>riascoltarti non ti imbarazza più</td></tr>
+      <tr><td>3</td><td>Conversi con un'app che risponde a voce</td><td>10 minuti al giorno</td><td>rispondi senza preparare la frase</td></tr>
+      <tr><td>4</td><td>Parli con una persona sola che conosci</td><td>15 minuti a settimana</td><td>ti scappa un errore e vai avanti</td></tr>
+      <tr><td>5</td><td>Dici una frase in una call o in una riunione</td><td>una volta a settimana</td><td>non la prepari più parola per parola</td></tr>
+      <tr><td>6</td><td>Parli senza preparazione davanti a più persone</td><td>quando capita</td><td>è il traguardo</td></tr>
+    </tbody>
+  </table>
+  <p>
+    I tempi sono indicativi. La regola resta una: sali quando il gradino ti annoia più di quanto ti spaventi. Se a un certo punto torni a bloccarti, scendi di uno e resta lì una
+    settimana. Succede a quasi tutti, e di solito poi si risale in fretta.
+  </p>
+
+  <h3>I primi due gradini: senza pubblico</h3>
+  <p>
+    Da solo nessuno ti giudica, quindi ti alleni soltanto a far uscire le parole. In macchina,
+    in doccia, mentre cucini: racconta cosa hai fatto e cosa farai domani. La
+    registrazione è più dura, perché senti la tua voce in inglese, ed è proprio per
+    questo che serve. Dopo qualche settimana diventa una voce come un'altra.
+  </p>
+
+  <h3>Il terzo gradino: qualcuno risponde, ma non giudica</h3>
+  <p>
+    Qui per la prima volta arriva una risposta vera, a cui non puoi prepararti. È il gradino dove
+    un'app di conversazione è utile, perché sbagliare davanti a lei non costa niente.
+    Quando ho progettato Vocele ho tenuto fuori di proposito tutto ciò che aggiunge
+    giudizio: niente classifiche con sconosciuti, niente promemoria che ti fanno
+    sentire in colpa, nessuna striscia di giorni che si azzera per punirti. Avevo anche fatto preparare una pioggia di coriandoli e un contatore di punti che saliva a ogni risposta, e li ho tolti: per chi
+    si vergogna, sembrare un gioco a premi è un'altra forma di esame.
+  </p>
+
+  <h3>Dal quarto al sesto: le persone vere</h3>
+  <p>
+    Scegli prima qualcuno che conosci e di cui ti fidi, un amico o un collega gentile.
+    Poi passa alla call, ma con un obiettivo minimo: una frase, una domanda, un "I
+    agree with Marco". Una frase a settimana sembra poco. Dopo due mesi sono otto
+    volte in cui hai parlato e non è successo niente.
+  </p>
+
+  <h2>Cosa dico quando mi si svuota la testa?</h2>
+  <p>
+    Il blocco dura pochi secondi, ma in quei secondi senti che tutti aspettano. Tieni
+    pronte delle frasi che ti fanno guadagnare tempo e che dici senza pensare.
+  </p>
+  <ul>
+    <li><em>"Give me a second, I'm thinking about how to put it."</em> Prendi tempo senza scusarti.</li>
+    <li><em>"Sorry, could you say that again?"</em> Se non hai capito, chiedere è normale anche tra madrelingua.</li>
+    <li><em>"What I mean is..."</em> Ricominci la frase in modo più semplice.</li>
+    <li><em>"I'm not sure of the word, but..."</em> Spieghi con parole tue invece di fermarti.</li>
+  </ul>
+  <p>
+    Ripetile a voce alta finché non escono da sole, come il tuo nome. Una frase da costruire sul momento non ti salva.
+  </p>
+
+  <h2>Cosa non funziona, anche se sembra logico?</h2>
+  <p>
+    Ripassare altra grammatica prima di parlare. Più regole hai in testa, più ti
+    controlli mentre parli, e il controllo è proprio ciò che ti blocca. La grammatica
+    serve, ma dopo, per capire l'errore che hai già fatto.
+  </p>
+  <p>
+    Anche aspettare di sentirti pronto non serve: quel giorno non arriva da solo, perché la sicurezza
+    cresce solo dopo che hai parlato. Anche evitare ogni occasione ha un costo: più
+    rimandi, più la prossima volta sembra difficile.
+  </p>
+
+  <h2>Come ti aiuta Vocele</h2>
+  <p>
+    Vocele è un coach linguistico con IA per iPhone che ti fa parlare dal primo
+    giorno. Parli a voce con i coach Luna e Lorenzo, che ti rispondono a voce, e scegli quanto sostegno vuoi: aiuto completo per costruire la frase, solo correzioni, oppure
+    immersione senza interruzioni. Quando sbagli, le parole da correggere restano evidenziate nella tua frase, con la versione giusta sotto, così vedi subito dove intervenire senza che nessuno ti interrompa.
+  </p>
+  <p>
+    Il piano del giorno nasce dagli errori di ieri, la grammatica è spiegata in
+    italiano e le classifiche sono solo tra amici. L'app arriverà presto sull'App Store: lascia la tua email e ti avvisiamo il giorno dell'uscita. Quando uscirà, potrai provarla con un account gratuito ad accesso
+    limitato, e nell'app vedrai cosa è incluso. I piani a pagamento sono Core a {core}
+    al mese, Fluency a {fluency} e Meta a {meta}, tutti con 3 giorni di prova gratuita. Su Core
+    hai 150 minuti di conversazione al mese: i dettagli sono nella
+    <a href="/it/pricing">pagina dei prezzi</a> e in quella sui
+    <a href="/it/fair-use">minuti inclusi</a>.
+  </p>
+  <p>
+    Per oggi ti basta il primo gradino: cinque minuti a voce alta, da solo, su cosa hai
+    fatto stamattina.
+  </p>
+</ArticleLayout>

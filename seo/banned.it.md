@@ -86,3 +86,13 @@ sbloccare il tuo potenziale, potenziare, ottimizzare (se non tecnico), implement
 - "ti obbliga a presentarti" (makes you show up), "presentarsi" vale "dire chi sei"
 - "Come allenarla." ripetuto sezione dopo sezione: calco e formula
 - aforismi inglesi spezzati in due frasi: "Un numero è X. Una curva è Y."
+
+## Trovati dal giudice (weekly 2026-12-21)
+
+- "dì" come imperativo di dire: si scrive "di'"
+- "è stata misurata" riferito a un fenomeno (it was measured), meglio "ci sono dati che lo mostrano"
+- "Qui entra" per introdurre un elemento (here comes in)
+- "allenare il fatto di parlare", si dice "allenarsi a parlare"
+- "serie" per streak, si dice "striscia di giorni"
+- "la cosa più semplice che hai" (the simplest thing you have)
+- "il più severo nella stanza" (in the room) come formula
