@@ -1,101 +1,95 @@
 ---
 import VsLayout from '../../layouts/VsLayout.astro';
-import { AUTHOR, ORG } from '../../site';
-import { vsBySlug } from '../../vs-pages';
-
-const page = vsBySlug('boldvoice');
-const article = {
-  '@context': 'https://schema.org',
-  '@type': 'Article',
-  headline: page.title,
-  description: page.description,
-  datePublished: page.datePublished,
-  dateModified: page.dateModified ?? page.datePublished,
-  inLanguage: 'en',
-  mainEntityOfPage: 'https://vocele.app/vs/boldvoice',
-  author: AUTHOR,
-  publisher: ORG,
-  image: 'https://vocele.app/og-image.jpg',
-};
 ---
 <VsLayout slug="boldvoice">
-  <script type="application/ld+json" is:inline set:html={JSON.stringify(article)} />
+  <p>BoldVoice costs $149.99 a year on the US App Store, which is about $12.50 a month, or $24.99 if you pay monthly. There's a 7-day free trial, and its sign-up page attaches it to the yearly plan. Without a subscription you get the first lesson.</p>
 
-  <p>BoldVoice is the specialist: an American accent course built on video lessons from dialect coaches, with sound-by-sound AI scoring, and it runs on Android too. Vocele is the alternative if your accent is fine on drills and falls apart in real conversation. You talk with a coach, see corrections inside your own sentence, keep the words you saved, and practice in nine languages, while BoldVoice teaches only English.</p>
+  <p>I checked these prices on 22 December 2026 against BoldVoice's App Store and Google Play listings, its FAQ and its web sign-up page. I build Vocele, a speaking app that also scores pronunciation, so read me as a competitor. I've put the reasons to choose BoldVoice before the reasons to choose mine.</p>
 
-  <p>If you already speak English well and want to sound more American, BoldVoice is a good pick, and I'd tell you to stay. People look for a BoldVoice alternative for other reasons: they want to speak more, not only repeat, they want grammar and vocabulary in the same app, or they're learning a language other than English. I've also compared Vocele with the other pronunciation specialist, <a href="/vs/elsa">ELSA Speak</a>, and with conversation apps like <a href="/vs/speak">Speak</a> and <a href="/vs/praktika">Praktika</a>.</p>
+  <h2>How much is BoldVoice in 2026?</h2>
 
-  <p>I build Vocele, so read this page as a biased source. My bias: I think accent is why people start looking for an app, and rarely why they stop speaking. Nobody searches for "AI conversation partner". Plenty of people search for why they sound foreign. When I wrote Vocele's positioning, I described the core pain as the learner who freezes in the team meeting, and a cleaner vowel doesn't unfreeze anyone on its own. Everything below about BoldVoice comes from its App Store listing, its own site and two independent reviews, linked where I quote them.</p>
+  <p>The <a href="https://apps.apple.com/us/app/boldvoice-accent-training/id1567841142">US App Store listing</a> shows ten in-app purchases, and only one of them says how long it lasts:</p>
 
-  <h2>What BoldVoice does well</h2>
+  <table>
+    <thead>
+      <tr><th>Name on the listing</th><th>US price</th><th>What that means</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>12 month Premium</td><td>$149.99</td><td>The yearly plan, about $12.50 a month</td></tr>
+      <tr><td>Premium</td><td>$24.99</td><td>Most likely the monthly plan: it fits the sign-up page's 2-to-1 ratio</td></tr>
+      <tr><td>Premium</td><td>$14.99, $89.99, $99.99, $167.99, $199.99</td><td>No period shown, so check the length before you tap</td></tr>
+    </tbody>
+  </table>
 
-  <p>BoldVoice has 4.8 stars from about 54,000 ratings on the US App Store, and its site claims more than 5 million downloads. Its lessons come from accent coaches the listing says have worked with Hollywood actors, delivered as short videos with interactive mouth diagrams that show how each sound is made. For a sound you've never been able to make, a person showing you where your tongue goes is hard to beat.</p>
+  <p>BoldVoice's <a href="https://start.boldvoice.com/start">web sign-up page</a> is simpler. It offers two plans, yearly and monthly, in your local currency, and a year paid monthly comes to twice the yearly price. It showed me Polish prices, but the US listing fits the same pattern: $24.99 a month is $299.88 over a year, against $149.99. The monthly plan only makes sense if you'll stop within six months.</p>
 
-  <p>The scoring is its other strength. The listing describes real-time pronunciation assessment, sound-by-sound analysis of each word, and recordings you can compare with a native speaker. Your learning path is built from an initial assessment and your native language, in daily tasks of 5 to 10 minutes. One App Store reviewer who's tried several apps wrote that they use BoldVoice the most "because it is the most sensitive in detecting mispronunciations."</p>
+  <p>The other prices on the listing are probably why you'll see different numbers quoted around the web. I couldn't find a BoldVoice price list that says who gets which. The number that counts is the one on your own checkout screen.</p>
 
-  <p>BoldVoice isn't drill-only, either. The listing names an AI chat partner for free-flowing conversation and practice scenarios for presentations, meetings, interviews and the TOEFL and IELTS. It runs on iPhone, iPad and Android, with web sign-up on its site.</p>
+  <h2>Is BoldVoice free?</h2>
 
-  <h2>Where BoldVoice falls short</h2>
+  <p>Free to download, yes. Free to use, barely: the App Store listing says that without a subscription you can open only the first lesson. The sign-up page compares the two versions side by side: on the free one, your personalized path is "preview only" and practicing with your own text is "limited", while the coach videos and full speech practice belong to Premium. One Google Play reviewer put it bluntly in February 2026: after two days, "you literally can't continue without the subscription."</p>
+
+  <p>BoldVoice also has a few free web tools, such as Accent Oracle. They sit outside the app and don't include the course.</p>
+
+  <h2>How the 7-day trial works</h2>
+
+  <p>The <a href="https://boldvoice.com/faq">FAQ</a> says your first seven days are free with every feature open. The sign-up page adds the part to remember: when the trial ends, you're charged for the whole year at once, and it renews every year until you cancel.</p>
+
+  <p>Read the payment screen even if you've done this before. A <a href="https://play.google.com/store/apps/details?id=com.wellocution.androidapp">Google Play</a> reviewer wrote in November 2026 that the annual fee, CA$139.64, was taken on the first day of a "7-day free trial". That's one report, and BoldVoice replied asking them to get in touch, but it takes ten seconds to check that the amount due today is zero.</p>
+
+  <p>I'm fussy about this for a reason. Apple rejected Vocele three times over how our subscription terms were shown, and then our own build check caught a screen that promised a free trial without naming the price it converts into. If I can write that screen by accident, so can anyone.</p>
+
+  <h2>Cancelling and refunds</h2>
+
+  <p>The App Store listing says to cancel at least 24 hours before the current period ends. Treat the trial the same way. If you subscribed on an iPhone, that's in Settings, under your Apple ID, then Subscriptions.</p>
+
+  <p>I couldn't find a refund window in BoldVoice's FAQ, sign-up page or terms. App Store purchases are refunded by Apple, and for anything else its support address is on the FAQ page. With a yearly plan charged in one payment, that makes the trial week the time to decide.</p>
+
+  <h2>Is BoldVoice worth it?</h2>
+
+  <p>For an American accent, I think so. It holds 4.8 stars from about 55,000 ratings on the US App Store and 4.6 from 13,100 reviews on <a href="https://play.google.com/store/apps/details?id=com.wellocution.androidapp">Google Play</a>. What you're paying for is hard to copy:</p>
 
   <ul>
-    <li><strong>English only, with an American target.</strong> The site calls itself an "American Accent Training App" and doesn't list a British or other target accent. If you're learning Spanish or German, it isn't for you.</li>
-    <li><strong>Not for early learners.</strong> Spencer Riley's review on Educational App Store (updated January 2026) says "this isn't really an app for someone just learning the English language" and that it's for people who already speak it and want to go further.</li>
-    <li><strong>Scoring that can misfire.</strong> The same review lists "AI sometimes misinterprets sounds or scores inconsistently" as a con. The same App Store reviewer who praised its sensitivity also wrote that it keeps saying "you are mispronouncing the same word even though you have made the correction."</li>
-    <li><strong>Long lessons.</strong> Educational App Store also found that "lessons can feel too long."</li>
-    <li><strong>Pronunciation first.</strong> Dataconomy's listing (updated June 2026) notes it "focuses primarily on pronunciation rather than grammar." Vocabulary review isn't part of the pitch either.</li>
+    <li><strong>Real coaches on video.</strong> The sign-up page counts more than 500 videos from Hollywood dialect coaches. For a sound you've never made, watching a person show you where the tongue goes beats any score.</li>
+    <li><strong>Strict scoring.</strong> It analyzes each word sound by sound. An App Store reviewer who also pays for ELSA uses BoldVoice the most "because it is the most sensitive in detecting mispronunciations."</li>
+    <li><strong>No practice cap on Premium.</strong> "Practice as much as you want," the sign-up page says.</li>
+    <li><strong>It runs on Android too,</strong> and you can sign up on the web.</li>
   </ul>
 
-  <p>BoldVoice offers a 7-day free trial. Check the price in the store before it converts.</p>
+  <p>It's a worse buy in four cases. You're still building basic English: its own FAQ says it's for people whose vocabulary and grammar are already strong. You want a British accent, because the site sells American accent training. You're learning any language besides English. Or you want grammar and vocabulary in the same subscription, since <a href="https://dataconomy.com/tools/boldvoice/">Dataconomy's listing</a> (read in October 2026) notes it "focuses primarily on pronunciation rather than grammar."</p>
 
-  <h2>What Vocele does differently</h2>
+  <p>Scoring can also misfire. The reviewer who praised its sensitivity says it sometimes insists you're wrong "even though you have made the correction", and <a href="https://www.educationalappstore.com/app/boldvoice-learn-pronunciation">Educational App Store</a> listed inconsistent scoring as a con when I read it in October.</p>
 
-  <p>The minuses first. Vocele has no video lessons from human coaches, no Android or web app, and it isn't on the App Store yet, so there are no ratings to compare. It runs on iPhone with iOS 17 or later. If watching a dialect coach demonstrate a sound is what helps you, Vocele doesn't do that.</p>
+  <h2>BoldVoice or Vocele?</h2>
 
-  <h3>Conversation is the main exercise</h3>
+  <p>My bias, stated plainly: I think accent is why people start looking for an app, and rarely why they stop speaking. When I wrote down who Vocele was for, I described someone who freezes in the team meeting. A cleaner vowel doesn't unfreeze anyone by itself.</p>
 
-  <p>You talk with a named coach, Luna or Lorenzo, about whatever you choose, and the replies are spoken aloud. Three modes set how much help you get: full scaffolding, corrections-only, or immersive. You can check your pronunciation on any spoken turn in a chat, so the accent work happens in sentences you came up with yourself, under the small pressure of a reply waiting.</p>
+  <p>So Vocele starts from conversation. You talk with a coach, Luna or Lorenzo, about whatever you like, and the words you got wrong light up inside your own sentence with the fix underneath. You can check your pronunciation on any spoken turn. Each word gets a score and the app names the sound behind it. Over time you see your score trend and a list of your weakest sounds. The <a href="/blog/ai-accent-training">accent training explainer</a> shows how that kind of scoring works.</p>
 
-  <h3>Corrections inside your sentence</h3>
-
-  <p>When you say something wrong, Vocele highlights the wrong words inside your own bubble and puts the fix beneath, with rule chips. I chose that over rewriting your sentence in a separate card on purpose, because you can see exactly where yours broke. Grammar rules are explained in your native language, with adaptive quizzes and a report of the sentences where you could have used the rule.</p>
-
-  <h3>Pronunciation with a history</h3>
-
-  <p>Vocele scores each word, diagnoses it down to the sound, and keeps your score history over weeks, with phrase drills and phoneme detail. My view: a single score is a verdict, and a trend is a coach. A score that flags the same word on Monday tells you less than a chart showing that sound climbing since last month. The <a href="/blog/ai-accent-training">explainer on AI accent training</a> covers how per-word scoring works.</p>
-
-  <h3>Words that come back</h3>
-
-  <p>Long-press a word in chat, tap a coach chip, or save a correction, and it goes into your review. Vocabulary returns on a spaced-repetition schedule in six modes: flashcards, matching, typing, listening, pictures and fill-in-the-blank. Each day's plan is built from the previous day's errors.</p>
-
-  <h2>Side by side</h2>
+  <p>What Vocele doesn't have: video coaches, mouth diagrams, an Android or web app, or a store listing yet. It also meters practice, which BoldVoice's Premium doesn't. The smallest plan covers 150 minutes of talk and 30 minutes of pronunciation scoring a month.</p>
 
   <table>
     <thead>
       <tr><th></th><th>BoldVoice</th><th>Vocele</th></tr>
     </thead>
     <tbody>
-      <tr><td>Languages you can learn</td><td>English (American accent)</td><td>9: Spanish, English, French, German, Italian, Portuguese, Japanese, Russian, Polish</td></tr>
-      <tr><td>Main format</td><td>Video lessons from accent coaches, drills, daily tasks</td><td>Open-topic conversation with named coaches in three support modes</td></tr>
-      <tr><td>Pronunciation</td><td>Real-time sound-by-sound scoring, compare with a native recording, mouth diagrams</td><td>Per-word score, sound-level diagnosis, history over weeks, phrase drills</td></tr>
-      <tr><td>Conversation</td><td>AI chat partner and practice scenarios</td><td>The core of the app, with pronunciation checks on any spoken turn</td></tr>
-      <tr><td>Grammar</td><td>Not the focus (Dataconomy)</td><td>Rules in your native language, adaptive quizzes, usage reports</td></tr>
-      <tr><td>Vocabulary review</td><td>Business vocabulary in scenarios</td><td>Spaced repetition in 6 modes, phrasebook, words saved from chat</td></tr>
-      <tr><td>Best level</td><td>Already speaks English, wants to polish (Educational App Store)</td><td>Three support modes, from full scaffolding to immersive</td></tr>
-      <tr><td>Trial</td><td>7 days</td><td>3 days</td></tr>
-      <tr><td>Ratings</td><td>4.8, ~54K (US App Store)</td><td>Pre-release, none yet</td></tr>
-      <tr><td>Platforms</td><td>iPhone, iPad, Android</td><td>iPhone (iOS 17+)</td></tr>
+      <tr><td>Monthly price (US)</td><td>$24.99</td><td>$14.99, $29.99 or $49.99</td></tr>
+      <tr><td>Yearly price (US)</td><td>$149.99</td><td>$107.88, $215.88 or $359.88</td></tr>
+      <tr><td>Free trial</td><td>7 days, on the yearly plan</td><td>3 days, on every plan</td></tr>
+      <tr><td>Practice limits when paid</td><td>No cap</td><td>150 to 600 minutes of talk and 30 to 120 of pronunciation scoring a month</td></tr>
+      <tr><td>Languages you can learn</td><td>English, American accent</td><td>9: Spanish, English, French, German, Italian, Portuguese, Japanese, Russian, Polish</td></tr>
+      <tr><td>Main format</td><td>Coach videos, drills, AI chat</td><td>Open conversation with a coach</td></tr>
+      <tr><td>Pronunciation</td><td>Sound-by-sound scoring, native recordings, mouth diagrams</td><td>Per-word score, sound diagnosis, score trend, weakest-sounds list</td></tr>
+      <tr><td>Grammar and saved words</td><td>Not the focus</td><td>Rules in your language; spaced repetition in 6 modes</td></tr>
+      <tr><td>Platforms</td><td>iPhone, iPad, Android</td><td>iPhone (iOS 17+), not released yet</td></tr>
     </tbody>
   </table>
 
-  <p>Vocele's plans cost $14.99, $29.99 or $49.99 a month. Every plan meters spoken conversation and pronunciation scoring by the month: Core includes 150 minutes of talk and 30 of pronunciation scoring, and the <a href="/pricing">pricing page</a> lists the rest.</p>
+  <p><strong>Buy BoldVoice</strong> if your English is already good and an American accent is the goal, if you learn best from a person on video, or if you're on Android. Take the yearly plan if you've used the trial every day, and the monthly one if you haven't.</p>
 
-  <h2>Which one should you pick</h2>
+  <p><strong>Wait for Vocele</strong> if your sounds are fine in drills and slip in conversation, or if you're learning a language other than English.</p>
 
-  <p><strong>BoldVoice</strong> is the better choice if your English is already strong and an American accent is the goal, if you learn best from a coach on video, or if you practice on Android.</p>
+  <p>Comparing prices before you decide? I've done the same check for <a href="/vs/fluently">Fluently</a>, <a href="/vs/loora">Loora</a> and <a href="/vs/talkpal">TalkPal</a>, and <a href="/vs/elsa">ELSA Speak</a> is the other big pronunciation app. If you're choosing between an app and a private accent coach, start with <a href="/blog/english-tutor-cost">what English tutors charge</a>.</p>
 
-  <p>Pick <strong>Vocele</strong> if your sounds are fine in drills and slip in conversation, if you want grammar fixes and saved words in the same place as your accent work, or if you're learning a language other than English.</p>
-
-  <p>Still comparing pronunciation specialists? <a href="/vs/elsa">Vocele vs ELSA Speak</a> covers the other big one, and <a href="/blog/best-ai-language-tutor-app">the best AI language tutor apps of 2026</a> puts BoldVoice next to six others. If the real choice is an app or a private accent coach, I price Vocele against tutoring at $200 to $320 a month, and <a href="/blog/ai-speaking-coach-vs-human-tutor">the AI coach vs human tutor comparison</a> is honest about where apps lose.</p>
-
-  <p>Vocele isn't on the App Store yet. If you want your accent trained inside real conversation, <a href="/pricing">see the plans and the 3-day trial</a>. I'll update this page when the listing goes live.</p>
+  <p>One last disclosure: Vocele hasn't launched. Its <a href="/pricing">prices and minutes</a> are public, so you can hold them against BoldVoice's today and try the app later.</p>
 </VsLayout>
