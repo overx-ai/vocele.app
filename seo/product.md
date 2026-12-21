@@ -32,7 +32,7 @@ Ten, matching `LocalizationHelper.supportedLanguages` in the app: English, Spani
 - Correction spans — the wrong words highlighted inside the learner's own sentence with the fix beneath; rule chips; "save corrected sentence".
 - Tap any word in chat to see meaning.
 - Post-session analysis (fluency + turns).
-- Accent practice: per-word pronunciation scoring (Azure), sound-level diagnosis, score history over weeks, phrase drills, phoneme detail. Opt-in "check pronunciation" on any spoken chat turn.
+- Accent practice: per-word pronunciation scoring (Azure), sound-level diagnosis, a daily trend of the overall pronunciation score, a list of the weakest sounds (averages), phrase drills, phoneme detail. There is no history or chart for a single sound: never claim one (checked in the app code 2026-12-22). Opt-in "check pronunciation" on any spoken chat turn.
 - Stories: CEFR-tuned scenes, TTS playback, comprehension questions answered aloud, retell from another character's POV, spaced re-surfacing.
 - Vocabulary with spaced repetition: flashcards, matching, typing, listening, picture rounds, cloze; themed word sets (work, travel, doctor, school…).
 - Phrasebook (offline-first) with its own SRS; saved from chat by long-press, coach chip, or correction.
