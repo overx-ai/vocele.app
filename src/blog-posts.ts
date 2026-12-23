@@ -100,9 +100,9 @@ export const BLOG_POSTS: BlogPost[] = [
     title: '¿Clases de inglés o una app con IA? Cuánto cuesta cada una',
     cardTitle: '¿Clases de inglés o app con IA?',
     description:
-      'Un buen maestro cobra unos $25–40 la hora: $200–320 al mes por dos clases a la semana. Vocele tendrá planes de $14.99–$49.99. ¿Cuál te conviene?',
+      'Un buen maestro cobra unos $25–40 USD la hora: $200–320 al mes por dos clases a la semana. Vocele tendrá planes de $14.99–$49.99. ¿Cuál te conviene?',
     datePublished: '2026-07-10',
-    dateModified: '2026-11-02',
+    dateModified: '2026-12-23',
     category: { label: 'Comparativa', gradient: 'learn' },
   },
   {

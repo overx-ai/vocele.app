@@ -3,16 +3,12 @@ import ArticleLayout from '../../../layouts/ArticleLayout.astro';
 
 const faq = [
   {
-    q: '¿Cuánto cuestan las clases de inglés particulares?',
-    a: 'En <a href="https://www.italki.com/en/teachers/english">italki</a>, un tutor de inglés cobra entre $4 y $60 dólares la hora. Con un maestro de $25–40 la hora, dos clases por semana suman unos $200–320 al mes. Los cursos en grupo suelen costar menos, pero el tiempo de habla se reparte entre todos los alumnos.',
-  },
-  {
     q: '¿Sirven las apps para aprender inglés de verdad?',
     a: 'Depende de qué habilidad entrenan. Las apps de juegos y tarjetas mejoran el vocabulario pasivo, pero no te hacen hablar. Una app de coaching con IA que te pide conversar en voz alta, te corrige al hablar y califica tu pronunciación entrena la conversación en los días que tú elijas, y eso es lo que más cuesta conseguir con clases de horario fijo.',
   },
   {
     q: '¿Qué es mejor para un adulto que trabaja: clases o una app?',
-    a: 'Para la mayoría, una combinación. Si hay que elegir una sola cosa, la que uses casi a diario te sirve más que la que uses dos veces por semana. Un adulto con trabajo y familia rara vez sostiene horarios fijos de clases; una práctica corta en el celular cabe en cualquier vida.',
+    a: 'Para la mayoría, una combinación. Si hay que elegir una sola cosa, la que uses casi a diario te sirve más que la que uses dos veces por semana. Un adulto con trabajo y familia rara vez sostiene horarios fijos de clases; una práctica corta en el celular es más fácil de acomodar.',
   },
   {
     q: '¿Cuánto cuesta un coach de inglés con IA?',
@@ -22,11 +18,10 @@ const faq = [
 ---
 <ArticleLayout slug="blog/clases-de-ingles-o-app-con-ia" faq={faq}>
   <p>
-    Un maestro particular de inglés cobra unos <strong>$25–40 dólares la hora</strong>;
-    dos clases por semana suman <strong>$200–320 al mes</strong>. Una app de
-    conversación con IA como Vocele tendrá planes de <strong>$14.99 a $49.99</strong>
-    al mes. Si trabajas y te da pena equivocarte, la app te da práctica casi diaria
-    por mucho menos dinero; si necesitas una cita fija que te obligue a practicar, paga la clase.
+    Un maestro particular de inglés con experiencia cobra unos <strong>$25–40 dólares la hora</strong>;
+    dos clases por semana suman <strong>$200–320 al mes</strong>. Vocele, una app de conversación con IA,
+    tendrá planes de <strong>$14.99 a $49.99</strong> al mes. Si te da pena equivocarte, la app te da
+    práctica casi diaria por menos dinero; si necesitas una cita fija que te obligue a practicar, paga la clase.
   </p>
 
   <p>
@@ -36,17 +31,28 @@ const faq = [
     corrija. Así que aquí saco esa cuenta, con números.
   </p>
 
+  <h2>¿Cuánto se cobra por una clase particular de inglés?</h2>
+  <p>
+    En línea se cobran entre $15 y $40 dólares la hora y, en persona, de $30 a $100 o más, según la
+    <a href="https://www.italki.com/en/blog/english-tutor-cost">guía de precios de italki</a>,
+    actualizada en diciembre de 2026. Con dos clases de una hora por semana, son unos $120–320 al mes
+    en línea y $240–800 o más en persona. La ciudad pesa mucho: para clases en persona, la misma guía
+    calcula $25–65 la hora en Houston, $40–90 en Los Ángeles y de 15 a 35 euros en Madrid y Barcelona.
+    No trae datos de México.
+  </p>
+
   <h2>Lo que de verdad pagas en cada opción</h2>
   <p>
     Las tarifas varían mucho. En <a href="https://www.italki.com/en/teachers/english">italki</a>
-    los tutores de inglés cobran entre $4 y $60 dólares la hora según su experiencia; yo
-    uso $25–40 como rango típico de un maestro con experiencia. Los minutos de clase
-    son una cuenta mía: dos clases de una hora por semana.
+    hay tutores de inglés desde $4 y hasta $60 dólares la hora, según su experiencia y el tipo de clase.
+    Para las cuentas de esta página uso $25–40, la parte alta del rango en línea, porque comparo con un
+    maestro con experiencia. Con uno de $15, las mismas ocho clases te cuestan $120 al mes. Los minutos
+    de clase son una cuenta mía: dos clases de una hora por semana.
   </p>
   <table>
-    <thead><tr><th></th><th>Clases particulares (2 por semana)</th><th>Curso grupal</th><th>Coach de IA</th></tr></thead>
+    <thead><tr><th></th><th>Clases particulares (2 por semana)</th><th>Curso grupal</th><th>Vocele (coach de IA)</th></tr></thead>
     <tbody>
-      <tr><td><strong>Costo mensual</strong></td><td>$200–320</td><td>Variable según la escuela</td><td>$14.99–$49.99</td></tr>
+      <tr><td><strong>Costo mensual (dólares)</strong></td><td>$200–320</td><td>$120–240 (a $15–30 la hora por alumno, según italki)</td><td>$14.99–$49.99</td></tr>
       <tr><td><strong>Minutos de conversación al mes</strong></td><td>Unos 480 (8 clases de una hora), y el maestro también habla</td><td>Los de la clase, repartidos entre todo el grupo</td><td>Hasta 150 (Core), 300 (Fluency) o 600 (Meta) con tu coach</td></tr>
       <tr><td><strong>Horario</strong></td><td>Fijo; si cancelas, a veces la pierdes</td><td>Fijo, con traslados</td><td>El tuyo: a las 6 am o a las 11 pm</td></tr>
       <tr><td><strong>Corrección</strong></td><td>Buena pero selectiva: deja pasar errores por no cortar la plática</td><td>Casi nula por alumno</td><td>Corrige tus frases, con el error marcado en tu propia oración</td></tr>
@@ -57,18 +63,16 @@ const faq = [
 
   <h2>El dato que cambia la decisión: cuánto y cuándo hablas</h2>
   <p>
-    Hablar inglés se aprende hablando. Suena obvio, pero mira la fila de minutos otra
-    vez. Con tutor tienes unas 8 horas de clase al mes, en dos clases por semana, y
+    A hablar inglés se aprende hablando, así que vuelve a la fila de minutos. Con tutor tienes unas 8 horas de clase al mes, en dos clases por semana, y
     en ellas también habla el maestro. En un grupo, tu parte es mucho menor. El plan
     Fluency de Vocele ($29.99) incluirá hasta 300 minutos de conversación con tu
     coach al mes, repartidos en los días que tú elijas; Core ($14.99), hasta 150.
   </p>
   <p>
     Es menos tiempo total que con el tutor, por una fracción del precio, y repartido
-    en más días. Para un adulto, practicar un poco casi a diario suele pesar más que
-    dos citas fijas. Y cuando diseñé las correcciones, decidí marcar el error dentro de
+    en más días. Para un adulto, un poco casi a diario puede ser más fácil de sostener que dos citas fijas. Y cuando diseñé las correcciones, decidí marcar el error dentro de
     la oración que acabas de decir, en vez de reescribirla en una tarjeta aparte: así ves <em>dónde</em>
-    te equivocaste, y eso es lo que se te queda.
+    te equivocaste, sin tener que comparar dos oraciones.
   </p>
   <p>
     Si entiendes casi todo pero te quedas en blanco al responder, lee
@@ -79,15 +83,15 @@ const faq = [
   <p>Hay casos en que el maestro gana, y hay que decirlo.</p>
   <ul>
     <li><strong>Necesitas una cita que te comprometa.</strong> Si sin una cita agendada no practicas, con la clase pagas por la disciplina.</li>
-    <li><strong>Situaciones muy delicadas</strong>, como un trámite legal o una negociación difícil, donde quieres el criterio de un nativo.</li>
-    <li><strong>Nivel muy avanzado</strong>, puliendo matices finos.</li>
+    <li><strong>Situaciones muy delicadas</strong>, como una negociación difícil, donde quieres que una persona revise contigo cada frase.</li>
+    <li><strong>Ya tienes un nivel muy avanzado</strong> y quieres pulir matices.</li>
   </ul>
 
   <h2>Cuándo te conviene más la app con IA</h2>
   <ul>
     <li><strong>Tu horario manda:</strong> trabajas, tienes familia, y la práctica tiene que caber en los huecos del día.</li>
     <li><strong>Te da pena equivocarte frente a gente.</strong> Practicar sin público es la forma más fácil de empezar.</li>
-    <li><strong>El presupuesto importa:</strong> $300 al mes durante un año son $3,600 dólares. La constancia muere donde muere el presupuesto.</li>
+    <li><strong>El presupuesto importa:</strong> $300 al mes durante un año son $3,600 dólares. Si no puedes pagarlo todo el año, es fácil que lo dejes a medias.</li>
     <li><strong>Quieres ver tu progreso en números:</strong> la pronunciación calificada palabra por palabra te enseña qué corregir, como cuento en <a href="/es/blog/errores-de-pronunciacion-en-ingles">los errores de pronunciación que nos delatan</a>.</li>
   </ul>
 
