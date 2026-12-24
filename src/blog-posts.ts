@@ -175,6 +175,7 @@ export const BLOG_POSTS: BlogPost[] = [
     description:
       "An English tutor costs $15 to $40 an hour online in 2026. Here's what that is per month and per year at two lessons a week, and where the extra month hides.",
     datePublished: '2026-11-30',
+    dateModified: '2026-12-24',
     category: { label: 'Coaching', gradient: 'talk' },
   },
   {
